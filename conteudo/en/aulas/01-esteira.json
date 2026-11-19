@@ -1,0 +1,316 @@
+{
+  "slug": "esteira",
+  "num": 1,
+  "titulo": "The queue line of a channel with an on-screen source",
+  "titulo_curto": "The channel's queue line",
+  "menu": "Queue line",
+  "minutos": 15,
+  "hero_alt": "A desk with monitors showing a transcript, a table of sources, and a vertical video being assembled.",
+  "lead": "The finviral, saudeviral, and advviral radars automatically make one video a day about what the biggest creators in the niche have published, with the source of each number on screen. r7e and promoavatar make the reel and the videos for each audience. Before you build your own, look at the whole queue line and the role of each tool.",
+  "objetivo": "explain the six stations of a channel's queue line with a source and choose which tool your channel starts with.",
+  "competencias": [
+    "esteira-do-canal",
+    "escolha-de-ferramenta",
+    "portao-antes-de-publicar"
+  ],
+  "aprende": [
+    {
+      "icone": "camadas",
+      "t": "The six stations of the queue line"
+    },
+    {
+      "icone": "video",
+      "t": "What each tool does: r7e, promoavatar, and the radars"
+    },
+    {
+      "icone": "escudo",
+      "t": "Why the queue and the gate come before automation"
+    },
+    {
+      "icone": "alvo",
+      "t": "Your channel's sheet"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "A radar's queue line (finviral, saudeviral, advviral)",
+      "sub": "The same engine in all three: only the channels, the rules, and the schedule change.",
+      "nos": [
+        {
+          "icone": "lupa",
+          "titulo": "Collection",
+          "sub": "canais.json",
+          "itens": [
+            {
+              "icone": "lista",
+              "t": "Metadata (yt-dlp)"
+            },
+            {
+              "icone": "chat",
+              "t": "Local transcription",
+              "sub": "Whisper large-v3"
+            }
+          ],
+          "detalhe": "Lists the videos from the channels in <code>canais.json</code> (metadata only, through yt-dlp), downloads the audio, and transcribes it on your own computer with inemavox (Whisper large-v3). No paid API in this step."
+        },
+        {
+          "icone": "arquivo",
+          "titulo": "Source base",
+          "sub": "base.md",
+          "itens": [
+            {
+              "icone": "usuario",
+              "t": "Who said it and the video"
+            },
+            {
+              "icone": "chat",
+              "t": "Verbatim excerpt"
+            }
+          ],
+          "detalhe": "The agent reads the transcripts and notes each number or fact with who said it, the video id, the date, and the verbatim excerpt from the transcript. This is the only raw material the script can use.",
+          "forte": true
+        },
+        {
+          "icone": "video",
+          "titulo": "Script",
+          "sub": "roteiro.json",
+          "itens": [
+            {
+              "icone": "robo",
+              "t": "claude -p (subscription)"
+            },
+            {
+              "icone": "arquivo",
+              "t": "legenda.txt to approve"
+            }
+          ],
+          "detalhe": "<code>claude -p</code>, through the subscription and with no API, writes the lines and the visuals into <code>roteiro.json</code> and the approval text into <code>legenda.txt</code>, always working from the base."
+        },
+        {
+          "icone": "portao",
+          "titulo": "Check",
+          "sub": "checar.py",
+          "itens": [
+            {
+              "icone": "check",
+              "t": "Is the excerpt in the transcript?"
+            },
+            {
+              "icone": "x",
+              "t": "Failed twice: it does not go out"
+            }
+          ],
+          "detalhe": "<code>checar.py</code> checks that each excerpt in the base is really in the transcript, that the numbers in the lines are spelled out, and that the niche notice and the CTA appear. If it fails, the script goes back once. If it fails again, the video is not made."
+        },
+        {
+          "icone": "usuario",
+          "titulo": "Avatar and video",
+          "sub": "HeyGen + stage",
+          "itens": [
+            {
+              "icone": "video",
+              "t": "Avatar from the studio"
+            },
+            {
+              "icone": "grafico",
+              "t": "Source in every scene"
+            }
+          ],
+          "detalhe": "Nei's avatar comes from the HeyGen studio (subscription). If it fails, the version with a photo and a local voice goes out instead. The stage is a page rendered frame by frame, with counters, word-by-word captions, and the source on screen in every scene."
+        },
+        {
+          "icone": "enviar",
+          "titulo": "Publishing",
+          "sub": "channel + bot",
+          "itens": [
+            {
+              "icone": "megafone",
+              "t": "YouTube via yt-pubx"
+            },
+            {
+              "icone": "enviar",
+              "t": "Video, no topic, or failed"
+            }
+          ],
+          "detalhe": "The video goes to the YouTube channel through <code>yt-pubx</code> and always to the bot on Telegram. The bot receives one of three things: the video, \"no topic\" (a weak day does not become a video), or \"failed at X\"."
+        }
+      ],
+      "volta": "Failed the check: the script goes back once",
+      "legenda": "Without a queue and without a gate, automating social media just means posting the wrong thing faster. That is why this is step 4: it uses the terminal, the assistant, and the queue from the previous steps.",
+      "rolagem": true,
+      "rolagem_fim": {
+        "titulo": "The whole assembly line",
+        "texto": "Collection and transcription feed the base; the base limits the script; the check blocks anything without a source; the avatar and the stage assemble the video; publishing always notifies you. Each station is a lesson in this course."
+      }
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Which tool does what",
+      "sub": "Tap each one. All of them are open INEMA repositories.",
+      "passos": [
+        {
+          "titulo": "r7e and r7ex",
+          "sub": "one thesis becomes a reel",
+          "texto": [
+            "You hand over one strong idea and out comes a 30-to-40-second 9:16 reel, in the 7-step trigger script, from the hook with a number to the request for a comment.",
+            "<b>r7e</b> (reel7etapas) gave the script; <b>r7ex</b> is the new standard (10/18/2026), with a TV-news finish. Lesson 2 of this course."
+          ],
+          "exemplo": {
+            "rot": "Input → output",
+            "texto": "One thesis of the day → one reel with an avatar, panels timed to the speech, and \"comenta PALAVRA\" at the end."
+          }
+        },
+        {
+          "titulo": "promoavatar",
+          "sub": "one video per audience",
+          "texto": [
+            "One topic becomes a script for each of 12 audiences (young people, 40+, entrepreneurs, educators…), each with its own trigger and its own channel.",
+            "The bot writes and <b>stops</b>: you approve before spending avatar and render. Lesson 6."
+          ],
+          "exemplo": {
+            "rot": "Input → output",
+            "texto": "\"/promoavatar &lt;assunto&gt;\" → 12 scripts, 2 gates, 12 reels delivered to each audience's channel."
+          }
+        },
+        {
+          "titulo": "promoavatar3",
+          "sub": "three videos per audience",
+          "texto": [
+            "The same topic yields three scripts for the same audience: <b>reach</b> (getting shared), <b>authority</b> (getting saved), and <b>promotional</b> (connecting pain to solution).",
+            "Recommended publishing order: reach → authority → promotional. Lesson 6."
+          ],
+          "exemplo": {
+            "rot": "Input → output",
+            "texto": "\"| alvos=jovens-alc,jovens-aut,jovens-pro\" → three videos for young people, with different CTAs."
+          }
+        },
+        {
+          "titulo": "The radars (xviral)",
+          "sub": "finviral, saudeviral, advviral",
+          "texto": [
+            "They watch what the biggest names in the niche published, check every number against the transcript, and publish one short a day, with the source on screen and the niche disclaimer.",
+            "Finance, health, and law use the <b>same engine</b>; only the channel list, the rules, and the schedule change. Lessons 3, 4, 5, and 7."
+          ],
+          "exemplo": {
+            "rot": "Input → output",
+            "texto": "Timer from Monday to Friday → a 40 to 60 s video with what they said yesterday and the day before, or \"no topic\"."
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Your channel's sheet",
+      "sub": "Copy it and fill it in before any automation. It guides the rest of the course.",
+      "blocos": [
+        {
+          "rot": "meu-canal.md",
+          "icone": "arquivo",
+          "conteudo": "# My channel\n\n## Niche\n- Topic: \n- Audience (who watches): \n\n## Where I start\n- [ ] r7e (a reel for one thesis)\n- [ ] promoavatar (one video per audience)\n- [ ] niche radar (what the biggest names said, with sources)\n\n## Pace\n- Frequency: \n- Run time: \n\n## Safety\n- Required niche disclaimer: \n- Who approves before publishing: \n- Where the failure alert goes (e.g., Telegram bot): "
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "What changes between the radars",
+            "html": "<ul><li><b>finviral</b>: finance, Top 10 of the Anbima FInfluence ranking, runs at 02:00, disclaimer \"this is not investment advice\".</li><li><b>saudeviral</b>: health, the most-watched doctors, nutritionists, and psychologists, runs at 05:00, disclaimer \"does not replace a medical consultation\" and a NO CONSENSUS stamp.</li><li><b>advviral</b>: law, 10 lawyers on YouTube, runs at 08:00, disclaimer \"does not replace advice from a lawyer\".</li></ul>"
+          },
+          {
+            "rot": "What stays the same",
+            "html": "<p>Collection by transcript, <code>base.md</code> with a literal excerpt, script by <code>claude -p</code> on the subscription, checking by <code>checar.py</code>, avatar by the studio, frame 0 with the date and the strongest number, a comment hook, and a CTA to inema.club.</p><p>The schedules are different so they don't compete for the GPU and HeyGen.</p>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "video",
+      "titulo": "Step 4 on video",
+      "sub": "r7e, promoavatar, and the viral channel for your niche, in under two minutes.",
+      "chave": "seq4-redes"
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "A radar's script failed the check twice in a row. What happens?",
+          "opcoes": [
+            "The agent swaps the numbers for rounded ones.",
+            "The video goes out anyway, with a warning.",
+            "The script keeps going back indefinitely until it passes.",
+            "The video is not made, and the bot receives the failure."
+          ],
+          "certa": 3,
+          "explica": "If it fails once, the script goes back for a fix. If it fails again, the video is not made. Better a day without a video than a number without a source.",
+          "cert": true,
+          "ref": "diagrama"
+        },
+        {
+          "p": "You want the same topic in three versions for the same audience: one to be shared, one to be saved, and one that leads to the course. Which tool?",
+          "opcoes": [
+            "finviral",
+            "r7ex",
+            "promoavatar3",
+            "promoavatar"
+          ],
+          "certa": 2,
+          "explica": "promoavatar3 makes three videos per audience: reach, authority, and promotional. promoavatar makes one video for each of 12 audiences.",
+          "ref": "passos"
+        },
+        {
+          "p": "What does the Telegram bot receive on a morning when the niche's channels published nothing relevant?",
+          "opcoes": [
+            "A short video with whatever there is, even if weak.",
+            "Nothing: silence means there was no video.",
+            "The \"no topic\" message.",
+            "An old video, republished."
+          ],
+          "certa": 2,
+          "explica": "The bot always receives one of three things: the video, \"no topic\", or \"failed at X\". A weak day doesn't become a video, and silence is never an answer.",
+          "ref": "diagrama"
+        },
+        {
+          "p": "Why do finviral, saudeviral, and advviral run at different times (02:00, 05:00, and 08:00)?",
+          "opcoes": [
+            "Because YouTube only accepts one upload per hour.",
+            "By lottery.",
+            "So they don't compete for the GPU and HeyGen on the same machine.",
+            "Because each audience wakes up at a different time."
+          ],
+          "certa": 2,
+          "explica": "All three use the same engine on the same machine. Separate schedules keep two of them from competing for the GPU and the avatar studio at the same time.",
+          "ref": "codigo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Go deeper",
+      "links": [
+        {
+          "t": "finviral guide",
+          "href": "https://inematds.github.io/finviral/guia/",
+          "icone": "grafico"
+        },
+        {
+          "t": "saudeviral guide",
+          "href": "https://inematds.github.io/saudeviral/guia/",
+          "icone": "escudo"
+        },
+        {
+          "t": "advviral guide",
+          "href": "https://inematds.github.io/advviral/guia/",
+          "icone": "lista"
+        },
+        {
+          "t": "Course overview (step 4 lesson)",
+          "href": "https://inematds.github.io/do-chat-ao-agente-v72/en/aulas/redes/index.html",
+          "icone": "camadas"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "videos-por-publico",
+  "num": 6,
+  "titulo": "One topic, many audiences: promoavatar and promoavatar3",
+  "titulo_curto": "Videos by audience",
+  "menu": "Audiences",
+  "minutos": 17,
+  "hero_alt": "A grid of twelve vertical screens, each with a different audience, over an editing desk.",
+  "lead": "The same topic doesn't persuade a young person and a retiree in the same way. promoavatar writes one script for each of 12 audiences; promoavatar3 writes three for the same audience: reach, authority, and promotional. In both, the bot writes and stops. You approve before spending avatar and render.",
+  "objetivo": "plan 3 videos for the same audience (reach, authority, promotional) with the two gates and the contract title of each avatar.",
+  "competencias": [
+    "videos-por-publico",
+    "portao-antes-do-gasto",
+    "titulo-contrato"
+  ],
+  "aprende": [
+    {
+      "icone": "usuario",
+      "t": "The 12 audiences and the trigger for each"
+    },
+    {
+      "icone": "camadas",
+      "t": "Reach, authority, and promotional"
+    },
+    {
+      "icone": "portao",
+      "t": "The two gates: before the avatar and before the render"
+    },
+    {
+      "icone": "arquivo",
+      "t": "Why the video title is a contract"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "The promoavatar cycle",
+      "sub": "Four phases and two gates. The pipeline stops on its own at the gates and only moves on when you release it.",
+      "nos": [
+        {
+          "icone": "arquivo",
+          "titulo": "Text",
+          "sub": "one script per audience",
+          "itens": [
+            {
+              "icone": "robo",
+              "t": "Agent writes"
+            },
+            {
+              "icone": "portao",
+              "t": "STOPS: /aprovar"
+            }
+          ],
+          "detalhe": "The agent saves one script per audience and sends each one in the chat with the exact title of the video. This is the first gate: you review it, and only then give <code>/aprovar</code>. Swapping the cover at this point is free.",
+          "forte": true
+        },
+        {
+          "icone": "usuario",
+          "titulo": "Avatar",
+          "sub": "one route per flow",
+          "itens": [
+            {
+              "icone": "video",
+              "t": "You in the studio (default)"
+            }
+          ],
+          "detalhe": "Who generates the avatar video. The default is you, in the HeyGen studio. There are routes where the bot generates it (script in the studio, credits, API), but only one per flow: two would generate the same video twice."
+        },
+        {
+          "icone": "baixar",
+          "titulo": "Download",
+          "sub": "by exact title",
+          "itens": [
+            {
+              "icone": "arquivo",
+              "t": "A8-mulheres-v1"
+            },
+            {
+              "icone": "portao",
+              "t": "STOPS: you check"
+            }
+          ],
+          "detalhe": "It looks in the studio for the video with the exact title and downloads it. One character off and nothing is found. Second gate: you check the downloaded avatars before spending the render queue."
+        },
+        {
+          "icone": "enviar",
+          "titulo": "Reel",
+          "sub": "delivery to the channel",
+          "itens": [
+            {
+              "icone": "megafone",
+              "t": "Audience channel"
+            }
+          ],
+          "detalhe": "Builds the 9:16 reel and delivers it to that audience's channel. Delivery is the last step of the pipeline: the <code>canal</code> field of each audience in <code>flow.json</code> says where it goes."
+        }
+      ],
+      "legenda": "Approving first is worth more than retrying later: avatar and render cost money and can't be undone. The first gate protects the avatar spend; the second protects the render spend."
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Three videos for the same audience (promoavatar3)",
+      "sub": "Publish in this order: reach → authority → promotional.",
+      "passos": [
+        {
+          "titulo": "Reach",
+          "sub": "-alc · 25–40 s",
+          "texto": [
+            "Goal: stop the scroll and get shared.",
+            "CTA: comment or share. Never commercial."
+          ],
+          "exemplo": {
+            "rot": "Title in the studio",
+            "texto": "C7-jovens-alc-v1"
+          }
+        },
+        {
+          "titulo": "Authority",
+          "sub": "-aut · 35–60 s",
+          "texto": [
+            "Goal: teach something concrete and get saved.",
+            "CTA: save, follow, or try it."
+          ],
+          "exemplo": {
+            "rot": "Title in the studio",
+            "texto": "C7-jovens-aut-v1"
+          }
+        },
+        {
+          "titulo": "Promotional",
+          "sub": "-pro · 30–45 s",
+          "texto": [
+            "Goal: connect the pain to the solution.",
+            "CTA: just one, to inema.club."
+          ],
+          "exemplo": {
+            "rot": "Title in the studio",
+            "texto": "C7-jovens-pro-v1"
+          }
+        },
+        {
+          "titulo": "The 12 audiences",
+          "sub": "each with its own trigger",
+          "texto": [
+            "everyday person, young people, professionals, women, entrepreneurs, technicians, 40+, 60+, educators, creators, career restart, and family. Each audience has its own trigger and its own channel."
+          ],
+          "exemplo": {
+            "rot": "40+ trigger",
+            "texto": "Your experience is worth more when AI multiplies it."
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The commands and the contract",
+      "sub": "Bot commands (inemaccbot). For your channel, what matters is the pattern: filter, see the plan, approve.",
+      "blocos": [
+        {
+          "rot": "bot chat",
+          "icone": "chat",
+          "conteudo": "# see the plan without spending anything (does not queue)\n/promoavatar3 <assunto> | alvos=jovens-alc,jovens-aut,jovens-pro | sombra\n\n# run for just one audience, across all three types\n/promoavatar3 <assunto> | alvos=jovens-alc,jovens-aut,jovens-pro\n\n# after reviewing the texts\n/aprovar C#7"
+        },
+        {
+          "rot": "titulo-contrato.txt",
+          "icone": "arquivo",
+          "conteudo": "promoavatar:   A<N>-<publico>-v1        ex.: A8-mulheres-v1\npromoavatar3:  C<N>-<publico>-<tipo>-v1 ex.: C7-jovens-pro-v1\n\nDownload matches by exact equality. Short suffixes (alc, aut, pro):\na long title was already truncated in the studio and broke the match."
+        },
+        {
+          "rot": "meus-3-videos.md",
+          "icone": "video",
+          "conteudo": "# Same subject, same audience: <audience>\n\nSubject: \nAudience trigger: \n\n| Type | Length | Goal | CTA | Title in the studio |\n|---|---|---|---|---|\n| reach | 25–40 s | get shared | comment or share | |\n| authority | 35–60 s | get saved | save, follow, or try it | |\n| promotional | 30–45 s | connect pain to solution | just one, to your site | |\n\nResult (comments in 7 days): alc __ · aut __ · pro __"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "Promoavatar × promoavatar3",
+            "html": "<ul><li><b>promoavatar</b>: one video per audience, 12 audiences. Reference A#N.</li><li><b>promoavatar3</b>: three videos per audience (alc, aut, pro), 36 possible targets. Reference C#N. The usual approach is to filter with <code>| alvos=</code>.</li><li>They are separate systems: changing one doesn't affect the other.</li></ul>"
+          },
+          {
+            "rot": "Viral variant",
+            "html": "<p><code>| prompt=viral</code>: reach above all. No brand, no course, and no inema.club in the script; the CTA is always about engagement, with free length from 15 to 45 s. The final clip becomes just the brand, so it doesn't compete with the request to comment.</p>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "simfila",
+      "titulo": "Check the download by title",
+      "sub": "The avatars are in the studio. The download looks for each one by its exact title.",
+      "tarefas": [
+        "C7-jovens-alc-v1",
+        "C7-jovens-aut-v1",
+        "C7-jovens-pro-v1",
+        "C7-40mais-alc-v1",
+        "C7-40mais-aut-v1"
+      ],
+      "falha": 3,
+      "rot": {
+        "entrada": "in the studio",
+        "rodando": "downloading",
+        "feito": "reel delivered",
+        "falhou": "not found",
+        "rodar": "Download and assemble",
+        "parar": "Stop",
+        "zerar": "Start over"
+      },
+      "msg": {
+        "inicio": "5 avatars ready in the studio. Click \"Baixar e montar\".",
+        "rodando": "Looking up each video by its exact title, downloading it, and assembling the reel.",
+        "parou": "Interrupted. Whatever was downloading goes back to the queue on the next round.",
+        "retoma": "Resumed: whatever already became a reel is not redone.",
+        "fim": "All reels delivered to the audience's channel.",
+        "fimfalha": "One video was not found: in the studio it was saved as \"C7-40mais-alcance-v1\". A title outside the contract never matches."
+      },
+      "legenda": "Illustrative simulation in the browser. The failure is on purpose: a title typed from memory, with the long suffix."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: the extra challenge for sequence 4",
+      "sub": "Do it after E4. You can use an avatar, your own camera, or just the scripts.",
+      "exercicios": [
+        {
+          "id": "desafio",
+          "titulo": "Challenge · 3 videos for the same audience",
+          "min": "1 week",
+          "dias": 7,
+          "texto": "Write <code>meus-3-videos.md</code> for an audience in your niche, publish in the order reach → authority → promotional, and note the comments on each one.",
+          "pronto": "all three went out with titles that follow the contract pattern, and you know which of the three brought the most comments."
+        }
+      ],
+      "fonte": "Extra challenge from <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "At what point is changing a reel's cover image free?",
+          "opcoes": [
+            "During the download.",
+            "It's never free.",
+            "At the text-phase gate, before any avatar or render.",
+            "After the reel has been assembled."
+          ],
+          "certa": 2,
+          "explica": "At the text gate, no avatar, image, or render has been generated yet. After that, changing it means redoing the reel.",
+          "cert": true,
+          "ref": "diagrama"
+        },
+        {
+          "p": "What is the CTA of a reach video?",
+          "opcoes": [
+            "Visit three websites.",
+            "Buy now.",
+            "Comment or share, never commercial.",
+            "Subscribe to the channel and the course."
+          ],
+          "certa": 2,
+          "explica": "Reach is meant to stop the scroll and get shared. The invitation to the website belongs in the promotional video.",
+          "ref": "passos"
+        },
+        {
+          "p": "The video was saved in the studio as \"C7-jovens-promocional-v1\". What happens at download?",
+          "opcoes": [
+            "It's not found: the title has to be exactly C7-jovens-pro-v1.",
+            "It downloads normally.",
+            "The bot fixes the name by itself.",
+            "It downloads the version without captions."
+          ],
+          "certa": 0,
+          "explica": "The download matches by exact text equality. That's why the chat sends the finished title, so it isn't typed from memory.",
+          "ref": "codigo"
+        },
+        {
+          "p": "What is \"| sombra\" for?",
+          "opcoes": [
+            "To skip the gates.",
+            "To see the plan (phase × target × queue) without queuing anything or spending anything.",
+            "To publish in secret.",
+            "To darken the video."
+          ],
+          "certa": 1,
+          "explica": "With \"| sombra\" the bot only prints the plan. That's how you check a new topic before spending GPU.",
+          "ref": "codigo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Go deeper",
+      "links": [
+        {
+          "t": "promoavatar guide",
+          "href": "https://inematds.github.io/promoavatar/guia/",
+          "icone": "megafone"
+        },
+        {
+          "t": "promoavatar3 guide",
+          "href": "https://inematds.github.io/promoavatar3/guia/",
+          "icone": "megafone"
+        }
+      ]
+    }
+  ]
+}

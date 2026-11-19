@@ -1,0 +1,297 @@
+{
+  "slug": "base-com-fonte",
+  "num": 4,
+  "titulo": "The sourced base: every number with the literal excerpt",
+  "titulo_curto": "The sourced base",
+  "menu": "Base",
+  "minutos": 18,
+  "hero_alt": "Screen with a long transcript and a highlighted excerpt being copied into a table.",
+  "lead": "The base.md is the heart of the channel with a source. Every number that goes on screen goes in with who said it, the video, the date, and an excerpt copied from the transcript, unedited. A script checks each excerpt; if any is not there, the video is discarded. Here you build your own base and your own checker.",
+  "objetivo": "build the base.md for a video in your niche, with a literal excerpt on each line, and check each excerpt against the transcript with a script.",
+  "competencias": [
+    "base-com-fonte",
+    "transcricao-local",
+    "conferencia-automatica"
+  ],
+  "aprende": [
+    {
+      "icone": "chat",
+      "t": "From the video to the transcript, on your computer"
+    },
+    {
+      "icone": "arquivo",
+      "t": "The five columns of the base.md"
+    },
+    {
+      "icone": "lupa",
+      "t": "What a literal excerpt is (and what it is not)"
+    },
+    {
+      "icone": "check",
+      "t": "A 15-line checker, like checar.py"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "From the video to the checked line",
+      "sub": "Click each block.",
+      "nos": [
+        {
+          "icone": "video",
+          "titulo": "Video",
+          "sub": "from a reference",
+          "itens": [
+            {
+              "icone": "lista",
+              "t": "id, date, title"
+            }
+          ],
+          "detalhe": "A video from one of the 5 channels in your <code>canais.md</code>. Write down the YouTube id, the date, and the title: they go in the \"Video\" column and in the source on screen."
+        },
+        {
+          "icone": "chat",
+          "titulo": "Transcript",
+          "sub": "local",
+          "itens": [
+            {
+              "icone": "chip",
+              "t": "Whisper large-v3"
+            }
+          ],
+          "detalhe": "The radars download only the audio and transcribe it on your own computer (inemavox, Whisper large-v3). Any local transcriber works. The <code>transcript.txt</code> file is the proof for everything that comes after."
+        },
+        {
+          "icone": "arquivo",
+          "titulo": "base.md",
+          "sub": "one line per number",
+          "itens": [
+            {
+              "icone": "grafico",
+              "t": "Number used"
+            },
+            {
+              "icone": "usuario",
+              "t": "Who said it"
+            },
+            {
+              "icone": "chat",
+              "t": "Excerpt in quotes"
+            }
+          ],
+          "detalhe": "Columns: number used, who said it, video (exact id), date, and excerpt. The excerpt goes in straight quotes and is a literal copy of a continuous piece of the transcript, 6 to 30 words, without editing or joining pieces.",
+          "forte": true
+        },
+        {
+          "icone": "portao",
+          "titulo": "Check",
+          "sub": "is the excerpt there?",
+          "itens": [
+            {
+              "icone": "check",
+              "t": "Ignores accents and punctuation"
+            },
+            {
+              "icone": "x",
+              "t": "Out: video discarded"
+            }
+          ],
+          "detalhe": "The script normalizes the text (lowercase, no accents, no punctuation) and looks for each excerpt inside the transcript of the cited video. An excerpt that is not there fails the whole base."
+        }
+      ],
+      "legenda": "The check does not judge whether the number is true in the world: it guarantees that someone said exactly that, in the cited video. That is why everything is attributed (\"according to him\")."
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Literal excerpt: right and wrong",
+      "sub": "Illustrative examples, from an invented transcript for the real estate niche.",
+      "passos": [
+        {
+          "titulo": "Right",
+          "sub": "continuous copy",
+          "texto": [
+            "Copy straight from the transcript, just as it is, even if the speech is loose. Between 6 and 30 words, enough to prove the number."
+          ],
+          "exemplo": {
+            "rot": "Excerpt",
+            "texto": "\"o aluguel médio aqui na região subiu doze por cento em um ano\""
+          }
+        },
+        {
+          "titulo": "Wrong: edited",
+          "sub": "polished the text",
+          "texto": [
+            "Swapping words to make it sound nicer breaks the check. The script can't find it and the video is dropped."
+          ],
+          "exemplo": {
+            "rot": "Excerpt",
+            "texto": "\"o valor médio do aluguel na região aumentou 12% no último ano\""
+          }
+        },
+        {
+          "titulo": "Wrong: pasted together",
+          "sub": "joined two pieces",
+          "texto": [
+            "Joining the start of one sentence with the end of another creates a sentence nobody said."
+          ],
+          "exemplo": {
+            "rot": "Excerpt",
+            "texto": "\"o aluguel médio subiu… e vai continuar subindo em dois mil e vinte e sete\""
+          }
+        },
+        {
+          "titulo": "Wrong: too short",
+          "sub": "proves nothing",
+          "texto": [
+            "Two or three words show up anywhere and don't show the context. Use at least 6."
+          ],
+          "exemplo": {
+            "rot": "Excerpt",
+            "texto": "\"twelve percent\""
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The models: transcribe, annotate, check",
+      "sub": "Run this in the agent's folder. Replace &lt;URL&gt; with the video you chose.",
+      "blocos": [
+        {
+          "rot": "terminal: audio + local transcription",
+          "icone": "terminal",
+          "conteudo": "yt-dlp -x --audio-format mp3 -o \"audio.%(ext)s\" \"<URL>\"\n# with inemavox (or another local transcriber):\npython transcrever_v1.py --in audio.mp3 --outdir tx --whisper-model large-v3"
+        },
+        {
+          "rot": "base.md",
+          "icone": "arquivo",
+          "conteudo": "| Number used | Who said it | Video | Date | Transcript excerpt |\n|---|---|---|---|---|\n| | | <YouTube id> | mm/dd/yyyy | \"<6 to 30 copied words>\" |"
+        },
+        {
+          "rot": "confere.py",
+          "icone": "check",
+          "conteudo": "#!/usr/bin/env python3\n\"\"\"usage: python3 confere.py base.md transcript.txt\nIs each quoted excerpt in the base found in the transcript? Exits 1 if any is missing.\"\"\"\nimport re, sys, unicodedata\n\ndef n(s):  # lowercase, no accents, no punctuation\n    s = unicodedata.normalize(\"NFD\", s.lower()).encode(\"ascii\", \"ignore\").decode()\n    return re.sub(r\"\\s+\", \" \", re.sub(r\"[^a-z0-9%]+\", \" \", s)).strip()\n\nbase = open(sys.argv[1], encoding=\"utf-8\").read()\ntx = n(open(sys.argv[2], encoding=\"utf-8\").read())\nfora = 0\nfor trecho in re.findall(r'\"([^\"]{20,})\"', base):\n    ok = n(trecho) in tx\n    fora += not ok\n    print(\"OK  \" if ok else \"FORA\", trecho[:70])\nsys.exit(1 if fora else 0)"
+        }
+      ],
+      "saida": {
+        "selo": "simulacao",
+        "abas": [
+          {
+            "rot": "Output",
+            "html": "<pre>OK   average rent in the region rose twelve percent in a year\nFORA the average rent value in the region increased 12% in the last year</pre><p>A FORA line: fix it by copying again from the transcript. The <code>checar.py</code> in the radars does the same for each video cited.</p>"
+          },
+          {
+            "rot": "Why normalize",
+            "html": "<p>The transcript and the base can differ in accents, commas, or capitalization without the meaning changing. Normalizing both sides avoids failing a line for no reason, and it still catches a swapped word or a pasted sentence.</p>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "simfila",
+      "titulo": "See the check in action",
+      "sub": "Each line of the base goes through the checker. Stop it in the middle and run it again.",
+      "tarefas": [
+        "Line 1 · rent rose 12% in a year",
+        "Line 2 · 3 neighborhoods with high vacancy",
+        "Line 3 · 30-day notice for rent increase",
+        "Line 4 · financing interest rate",
+        "Line 5 · 40% of contracts renewed"
+      ],
+      "falha": 3,
+      "rot": {
+        "entrada": "base.md",
+        "rodando": "checking",
+        "feito": "found",
+        "falhou": "not in the transcript",
+        "rodar": "Check the base",
+        "parar": "Stop",
+        "zerar": "Start over"
+      },
+      "msg": {
+        "inicio": "5 lines in base.md. Click \"Check the base\".",
+        "rodando": "Checking: each excerpt is searched for in the transcript of the cited video.",
+        "parou": "Stopped. The middle line was left as checking. Run it again.",
+        "retoma": "Resumed: the line that was checking goes back to the queue; the ones already found are not redone.",
+        "fim": "Base checked: all lines found.",
+        "fimfalha": "One line is not in the transcript. In the radar, this fails the base: the script goes back once, and if it fails again, the video is not made."
+      },
+      "legenda": "Illustrative simulation in the browser. The failing line is deliberate: its excerpt was \"improved\" and is no longer literal."
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: your base with its source",
+      "sub": "Exercise 3 of sequence 4.",
+      "exercicios": [
+        {
+          "id": "e3",
+          "titulo": "E3 · The base with its source",
+          "min": "30 min",
+          "texto": "Transcribe a video from one of your 5 channels and build the <code>base.md</code> with the number, who said it, video, date, and literal excerpt. Run <code>confere.py</code>.",
+          "pronto": "each line has the literal excerpt in quotes and <code>confere.py</code> prints only OK."
+        }
+      ],
+      "fonte": "Full exercise: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "You replaced \"twelve percent\" with \"12%\" in the base excerpt to make it cleaner. What happens in the check?",
+          "opcoes": [
+            "The script converts it on its own.",
+            "It only fails if the number is wrong.",
+            "The excerpt is no longer literal and the check fails.",
+            "Nothing: the meaning is the same."
+          ],
+          "certa": 2,
+          "explica": "Normalization ignores accents, punctuation, and capitalization, but it does not swap a word for a numeral. An edited excerpt is no longer a literal copy.",
+          "cert": true,
+          "ref": "passos"
+        },
+        {
+          "p": "What does the check guarantee?",
+          "opcoes": [
+            "That the channel is trustworthy.",
+            "That the number is true in the real world.",
+            "That someone said exactly that, in the cited video.",
+            "That the video will go viral."
+          ],
+          "certa": 2,
+          "explica": "It proves attribution, not truth. That's why everything is reported (\"according to him\") and trust comes from the choice of channels (lesson 3).",
+          "ref": "diagrama"
+        },
+        {
+          "p": "Which excerpt works for the base?",
+          "opcoes": [
+            "Your own summary of what he meant.",
+            "\"twelve percent\"",
+            "The start of one sentence pasted onto the end of another.",
+            "One continuous stretch of 6 to 30 words, copied from the transcript."
+          ],
+          "certa": 3,
+          "explica": "Too short doesn't prove context; a summary and a paste-up are not literal.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Go deeper",
+      "links": [
+        {
+          "t": "finviral guide (how checar.py works)",
+          "href": "https://inematds.github.io/finviral/guia/",
+          "icone": "grafico"
+        },
+        {
+          "t": "finviral repository",
+          "href": "https://github.com/inematds/finviral",
+          "icone": "git"
+        }
+      ]
+    }
+  ]
+}

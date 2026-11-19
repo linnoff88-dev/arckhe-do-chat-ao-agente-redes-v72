@@ -1,0 +1,220 @@
+{
+  "slug": "seu-plano",
+  "num": 8,
+  "titulo": "Tu canal, en el orden correcto",
+  "titulo_curto": "Tu plan",
+  "menu": "Plan",
+  "minutos": 12,
+  "hero_alt": "Mesa organizada con un cuaderno de planificación abierto, un calendario y un celular vertical apoyado.",
+  "lead": "Viste toda la cadena. Ahora junta las piezas en el orden en que dependen una de otra: el reel en papel, las reglas, la base, el guion revisado, la agenda y la semana con compuerta. Genera tu plan con fechas y vuelve a la visión general de la formación para ver cómo este nivel se apoya en los otros tres.",
+  "objetivo": "salir con un plan con fechas de los 7 ejercicios del nivel 4 y saber decir, en cada etapa, qué prueba que quedó lista.",
+  "competencias": [
+    "plano-do-canal",
+    "agenda-con-portao"
+  ],
+  "aprende": [
+    {
+      "icone": "camadas",
+      "t": "El orden de las piezas y por qué importa"
+    },
+    {
+      "icone": "calendario",
+      "t": "Tu plan con fechas (.md y calendario)"
+    },
+    {
+      "icone": "check",
+      "t": "Qué prueba cada etapa"
+    },
+    {
+      "icone": "seta",
+      "t": "Dónde encaja este nivel en la formación"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "Las piezas, en el orden de la dependencia",
+      "sub": "Haz clic en cada nivel. Cada uno usa lo que vino antes.",
+      "nos": [
+        {
+          "icone": "video",
+          "titulo": "Reel en papel",
+          "sub": "clase 2 · E1",
+          "detalhe": "El reel en 7 etapas, a partir de un plan con nota 7 o más. Prueba: lo lees en menos de 45 s y la primera frase atrapa."
+        },
+        {
+          "icone": "escudo",
+          "titulo": "Nicho y reglas",
+          "sub": "clase 3 · E2",
+          "detalhe": "<code>canais.md</code> y <code>regras.md</code>. Prueba: 5 referencias con criterio de una línea y el aviso obligatorio escrito."
+        },
+        {
+          "icone": "arquivo",
+          "titulo": "Base con fuente",
+          "sub": "clase 4 · E3",
+          "detalhe": "<code>base.md</code> de un video transcrito. Prueba: el <code>confere.py</code> imprime solo OK.",
+          "forte": true
+        },
+        {
+          "icone": "chat",
+          "titulo": "Guion verificado",
+          "sub": "clase 5 · E4",
+          "detalhe": "El guion de 60 s pedido al agente. Prueba: todo número está en la base y la lista de la compuerta está marcada."
+        },
+        {
+          "icone": "relogio",
+          "titulo": "Agenda",
+          "sub": "clase 7 · E5",
+          "detalhe": "El timer o el cron escrito. Prueba: aparece la próxima ronda y sabes qué pasa en un día sin tema."
+        },
+        {
+          "icone": "portao",
+          "titulo": "Semana con compuerta",
+          "sub": "clase 7 · E6",
+          "detalhe": "Una semana aprobando cada video, con los rechazos convirtiéndose en reglas. Prueba: 3 días seguidos sin rechazar."
+        }
+      ],
+      "legenda": "El desafío extra (3 videos para el mismo público, clase 6) entra cuando el E4 esté listo. No depende de la agenda."
+    },
+    {
+      "tipo": "gerador",
+      "titulo": "Genera tu plan con fechas",
+      "sub": "Elige la fecha de inicio y cuánto tiempo tienes por semana. El plan respeta los ejercicios que piden días de uso real.",
+      "curso": "Redes en automático",
+      "horas_padrao": 3,
+      "degraus": [
+        {
+          "titulo": "Reel en 7 etapas",
+          "aula": "reel-7-etapas"
+        },
+        {
+          "titulo": "Nicho y reglas",
+          "aula": "nicho-e-regras"
+        },
+        {
+          "titulo": "Base con fuente",
+          "aula": "base-com-fonte"
+        },
+        {
+          "titulo": "Guion verificado",
+          "aula": "roteiro-conferido"
+        },
+        {
+          "titulo": "Videos por público",
+          "aula": "videos-por-publico"
+        },
+        {
+          "titulo": "Agenda y compuerta",
+          "aula": "agenda-e-portao"
+        }
+      ],
+      "txt": {
+        "titulo": "Plan — Redes en automático",
+        "inicio": "Inicio",
+        "ritmo": "Ritmo",
+        "termino": "Término previsto",
+        "ate": "hasta",
+        "pronto": "listo cuando",
+        "semanas": "semanas",
+        "travou": "## Lo que rechacé y la regla que creé",
+        "h": "h por semana",
+        "ex1": "ejercicio",
+        "exs": "ejercicios"
+      }
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "El nivel 4 en tres frases",
+      "itens": [
+        {
+          "t": "Fuente antes del video",
+          "texto": "Todo número de la pantalla tiene quién lo dijo, el video y el fragmento literal. Si no lo tiene, no entra."
+        },
+        {
+          "t": "Lo barato antes de lo caro",
+          "texto": "El plan, el texto y la verificación vienen antes del avatar y el render. La compuerta queda donde empieza el gasto."
+        },
+        {
+          "t": "El rechazo se vuelve regla",
+          "texto": "La agenda corre sola, pero cada rechazo tuyo se vuelve una línea en regras.md. La compuerta solo se va cuando los rechazos paran."
+        }
+      ]
+    },
+    {
+      "tipo": "video",
+      "titulo": "La formación completa en video",
+      "sub": "Dónde entra este nivel: terminal, asistente, colas y redes.",
+      "chave": "jornada-ia"
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Prueba final",
+      "sub": "Una pregunta por pieza de la cadena.",
+      "perguntas": [
+        {
+          "p": "¿Cuál de estos órdenes respeta la dependencia entre las piezas?",
+          "opcoes": [
+            "Semana con compuerta → regras → base.",
+            "Guion → agenda → regras → base.",
+            "Agenda → base → regras → guion.",
+            "Regras → base → guion verificado → agenda → semana con compuerta."
+          ],
+          "certa": 3,
+          "explica": "La base depende de las referencias y de las reglas; el guion depende de la base; la agenda solo tiene sentido con el guion verificado; la compuerta viene al final, con la agenda corriendo.",
+          "cert": true,
+          "ref": "diagrama"
+        },
+        {
+          "p": "¿Qué prueba que tu base con fuente está lista?",
+          "opcoes": [
+            "El agente dijo que está bien.",
+            "El verificador encuentra cada fragmento en la transcripción (solo OK).",
+            "Tiene más de 20 líneas.",
+            "Los números parecen razonables."
+          ],
+          "certa": 1,
+          "explica": "Listo cuando es verificable: el script busca cada fragmento en la transcripción. La opinión, tuya o del agente, no es prueba.",
+          "ref": "diagrama"
+        },
+        {
+          "p": "¿Dónde protege más la compuerta el dinero y el tiempo?",
+          "opcoes": [
+            "Antes del avatar y del render, que cuestan y no se deshacen.",
+            "Después de la publicación.",
+            "En la elección de la música.",
+            "En ningún lugar: es solo una formalidad."
+          ],
+          "certa": 0,
+          "explica": "En los promoavatar, la primera compuerta protege el gasto de avatar y la segunda, el de render. El texto es la parte barata de equivocarse.",
+          "ref": "resumo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Sigue por aquí",
+      "links": [
+        {
+          "t": "Visión general de la formación Del chat al agente",
+          "href": "https://inematds.github.io/do-chat-ao-agente-v72/es/",
+          "icone": "camadas"
+        },
+        {
+          "t": "Los 23 ejercicios de la formación",
+          "href": "https://inematds.github.io/jornada-agentes/guia/",
+          "icone": "lista"
+        },
+        {
+          "t": "Área de la formación en eventos",
+          "href": "https://eventos.inema.pro/do-chat-ao-agente/",
+          "icone": "alvo"
+        },
+        {
+          "t": "Cursos gratuitos en INEMA.CLUB",
+          "href": "https://www.inema.club/cursos/",
+          "icone": "seta"
+        }
+      ]
+    }
+  ]
+}

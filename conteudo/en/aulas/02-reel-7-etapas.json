@@ -1,0 +1,334 @@
+{
+  "slug": "reel-7-etapas",
+  "num": 2,
+  "titulo": "The reel in 7 stages: plan before speech",
+  "titulo_curto": "The reel in 7 stages",
+  "menu": "Reel r7e",
+  "minutos": 18,
+  "hero_alt": "A vertical phone on a dark table, with a script split into seven cards beside it.",
+  "lead": "The r7e gives you the script: seven trigger parts, from a hook with a number to a request for comments. It took four batches of reels to reach the r7ex pattern: the content got right when the plan came before the spoken lines, and the form got right with a TV-news finish. Here you learn the plan, the seven parts, and the rules for the spoken lines.",
+  "objetivo": "write a 30 to 45 s reel in 7 steps from a plan with audience, desire, hook with a number, score, and destination.",
+  "competencias": [
+    "plano-do-reel",
+    "roteiro-r7e",
+    "fala-para-avatar"
+  ],
+  "aprende": [
+    {
+      "icone": "alvo",
+      "t": "The plan in five fields, before writing the spoken lines"
+    },
+    {
+      "icone": "video",
+      "t": "The seven parts, with the real example from the hacker reel"
+    },
+    {
+      "icone": "lista",
+      "t": "The rules for the spoken lines: length, numbers spelled out, CTA"
+    },
+    {
+      "icone": "grafico",
+      "t": "What the four batches taught"
+    }
+  ],
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "From thesis to reel in r7ex",
+      "sub": "Claude writes, Codex draws, HeyGen speaks, and the engine syncs everything to the voice.",
+      "nos": [
+        {
+          "icone": "alvo",
+          "titulo": "Plan",
+          "sub": "before the spoken lines",
+          "itens": [
+            {
+              "icone": "usuario",
+              "t": "Person and what they want"
+            },
+            {
+              "icone": "grafico",
+              "t": "Score 0–10"
+            }
+          ],
+          "detalhe": "Person, what they want, hook with a number or fact, potential score, and destination on inema.club. Below 7, change the angle or the topic before writing any spoken line.",
+          "forte": true
+        },
+        {
+          "icone": "arquivo",
+          "titulo": "Sheet",
+          "sub": "ficha.yaml",
+          "itens": [
+            {
+              "icone": "lista",
+              "t": "7 parts: spoken line + image + panel"
+            }
+          ],
+          "detalhe": "<code>python3 r7ex.py novo &lt;slug&gt;</code> creates the sheet from the template. You write the plan, the opening, the seven parts (spoken line, image or screenshot, panel), the CTA, and where to publish."
+        },
+        {
+          "icone": "portao",
+          "titulo": "Check",
+          "sub": "sheet gate",
+          "itens": [
+            {
+              "icone": "check",
+              "t": "7 parts, 550–700 characters"
+            }
+          ],
+          "detalhe": "<code>r7ex.py checar</code> requires 7 parts, a spoken line of 550 to 700 characters, and that every panel or counter word exists in the spoken line of that part."
+        },
+        {
+          "icone": "video",
+          "titulo": "Make",
+          "sub": "images + avatar + render",
+          "itens": [
+            {
+              "icone": "usuario",
+              "t": "Avatar only with the OK"
+            },
+            {
+              "icone": "grafico",
+              "t": "12-frame sheet"
+            }
+          ],
+          "detalhe": "Images by Codex, avatar by the HeyGen studio (only with the written OK in <code>APROVADO_HEYGEN</code>), scene, render, and the review sheet. You read the opening title and the sheet before sending."
+        },
+        {
+          "icone": "enviar",
+          "titulo": "Queue",
+          "sub": "bot + channel",
+          "itens": [
+            {
+              "icone": "fila",
+              "t": "Never direct upload"
+            }
+          ],
+          "detalhe": "It goes to the bot on Telegram and joins the end of the channel queue (1 every 2 hours). Never direct upload: the queue spaces out the posts and leaves time to hold back a video."
+        }
+      ],
+      "legenda": "Example from the r7ex repository. For your channel, what matters is the order: plan → sheet → gate → media → review → queue.",
+      "rolagem": true,
+      "rolagem_fim": {
+        "titulo": "The whole path",
+        "texto": "No avatar or render before the plan and the sheet gate. What costs money (avatar, images, render) only starts after the cheap part (text) has passed."
+      }
+    },
+    {
+      "tipo": "passos",
+      "titulo": "The 7 parts, in the hacker reel",
+      "sub": "Real example from r7ex (published reel). The order of parts 2 to 6 adapts to the topic; it is always seven parts of ~30–40 s.",
+      "passos": [
+        {
+          "titulo": "Hook",
+          "sub": "trigger + number",
+          "texto": [
+            "Fear, novelty, or provocation, <b>with a number or fact</b>. Never defuse the trigger in the same sentence."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "Hackers broke into OpenCode… US$ 1,700 in one night."
+          }
+        },
+        {
+          "titulo": "Fear or proof",
+          "sub": "why it's about you",
+          "texto": [
+            "Show why this hits the people watching. It can also be proof: \"it has already happened 3 times\"."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "The key is the password the AI uses… yours could be next."
+          }
+        },
+        {
+          "titulo": "Desire",
+          "sub": "how it looks if it works out",
+          "texto": [
+            "The person pictures themselves on the other side of the problem."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "Imagine sleeping soundly knowing that… the loss has a cap."
+          }
+        },
+        {
+          "titulo": "Ease",
+          "sub": "knocks down the objection",
+          "texto": [
+            "Answers the \"I'm not technical\" or \"I don't have time\" before the person scrolls away."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "You don't need to be an expert, or a programmer."
+          }
+        },
+        {
+          "titulo": "Discovery",
+          "sub": "the method, with 3 items",
+          "texto": [
+            "This is where the name of the solution or the method goes, preferably in three items."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "There are three adjustments: a limit, one key per use, an alarm…"
+          }
+        },
+        {
+          "titulo": "Benefit",
+          "sub": "the after, or urgency",
+          "texto": [
+            "What life looks like afterward, or the \"take advantage before…\"."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "The scare turns into a notification on your phone…"
+          }
+        },
+        {
+          "titulo": "Comment",
+          "sub": "one small action",
+          "texto": [
+            "The fixed closing leads to inema.club and asks for a comment. In the reel7etapas the request is \"comment WORD\"; in the r7ex, \"ask me for the link\"."
+          ],
+          "exemplo": {
+            "rot": "Spoken line",
+            "texto": "It's all on inema dot club. Or ask me for the link here in the comments."
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "The plan and script for your reel",
+      "sub": "Fill in the plan first. If the score comes out below 7, change the angle before you write the script.",
+      "blocos": [
+        {
+          "rot": "plano.md",
+          "icone": "alvo",
+          "conteudo": "# Plano do reel\n\n- Person (who is watching): \n- What they want (one sentence: win something, solve a pain, reach a desire): \n- Hook (fear, novelty or provocation, with a number or fact): \n- Source of the number: \n- Potential score (0–10) — \"a stranger scrolling the feed would stop here?\": \n- Destination (the page that solves it, becomes the proof screenshot): "
+        },
+        {
+          "rot": "reel-r7e.md",
+          "icone": "video",
+          "conteudo": "| # | Parte | Fala (números por extenso) | Tela (imagem ou print + painel) |\n|---|---|---|---|\n| 1 | Hook (trigger + number) | | |\n| 2 | Fear or proof | | |\n| 3 | Desire | | |\n| 4 | Ease | | |\n| 5 | Discovery (3 items) | | |\n| 6 | Benefit or urgency | | |\n| 7 | Comment | Tá tudo no <seu site>. Ou me pede o link aqui nos comentários. | |\n\nTotal speech: 550 to 700 characters (~30–40 s)."
+        },
+        {
+          "rot": "request to the agent",
+          "icone": "chat",
+          "conteudo": "Based on the plano.md below, write the speech for a reel in 7 parts\n(hook with the number, fear or proof, desire, ease, discovery with\n3 items, benefit, comment). Rules:\n- 550 to 700 characters in total;\n- numbers and years written out in words in the speech;\n- no part ends on a loose number;\n- do not make up numbers: use only what is in the plan, with the source;\n- the first sentence never starts with \"Imagine\", \"Hello\" or \"In this video\".\n\n<paste the plano.md here>"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "The 4 batches",
+            "html": "<ul><li><b>Batch 1</b> (hook = promise, blurred photo): no views on TikTok or Instagram.</li><li><b>Batch 2</b> (only the hook became a trigger with a number): better, \"still average\".</li><li><b>Batch 3</b> (plan before the script, strong theses, fixed CTA, real screenshots): the content hit the mark.</li><li><b>Batch 4, r7ex</b> (same script, newscast-style finish): the form hit the mark. Standard since 10/18/2026.</li></ul>"
+          },
+          {
+            "rot": "Script rules",
+            "html": "<p>Script of 550 to 700 characters. Numbers and years written out in words, because the avatar reads them; the caption swaps them for digits. Never make up a number; \"free\" only when the page says so.</p><p>The plan targets a general audience (AI translated into everyday life), not the niche, because the goal of the reel is to bring in new people.</p>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Practice: your reel on paper",
+      "sub": "Exercise 1 of sequence 4.",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "E1 · A 7-step reel, on paper",
+          "min": "20 min",
+          "texto": "Fill in the <code>plano.md</code> and write the 30-to-45-second reel for your niche using the 7-part model. Read it aloud and time yourself.",
+          "pronto": "you read it aloud in under 45 s, the plan score is 7 or higher, and the first sentence already hooks (in the r7ex standard: the trigger with a number or fact)."
+        }
+      ],
+      "fonte": "The original exercise list says \"the first sentence already states the gain\". The r7ex standard (10/18/2026) swapped the gain for the trigger with a number in the hook, after batches with no views. Exercises: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Test what you learned",
+      "sub": "The explanation appears after your answer.",
+      "perguntas": [
+        {
+          "p": "Your plan scored 5 on \"a stranger scrolling the feed would stop here?\". What do you do?",
+          "opcoes": [
+            "Record the avatar twice.",
+            "Change the angle or the topic before writing the script.",
+            "Write the script and see how it turns out.",
+            "Turn up the background music."
+          ],
+          "certa": 1,
+          "explica": "Below 7, you change the angle or the topic. The plan exists precisely so you make mistakes on the cheap part (text), not the expensive part (avatar and render).",
+          "cert": true,
+          "ref": "diagrama"
+        },
+        {
+          "p": "Which of these is a hook in the r7ex standard?",
+          "opcoes": [
+            "\"Hackers broke into OpenCode: US$ 1,700 in one night.\"",
+            "\"Comment SECURITY and I'll send you the link.\"",
+            "\"Your agent obeys and spends less.\"",
+            "\"Hi, today I'm going to talk about security.\""
+          ],
+          "certa": 0,
+          "explica": "Hook = trigger (fear, novelty, or provocation) with a number or a fact. \"Spends less\" is a promise, the hook from batch 1, which got no views.",
+          "ref": "passos"
+        },
+        {
+          "p": "Why does the script write \"mil e setecentos\" instead of \"1.700\"?",
+          "opcoes": [
+            "Because YouTube blocks numbers.",
+            "It doesn't need to: it makes no difference.",
+            "Because the avatar reads the script; the caption is what swaps in the numerals.",
+            "Because it looks more elegant."
+          ],
+          "certa": 2,
+          "explica": "The avatar reads the text as written. Spelled out, it pronounces it right; the on-screen caption shows the numerals.",
+          "ref": "codigo"
+        },
+        {
+          "p": "What did the four batches show?",
+          "opcoes": [
+            "That only the form matters.",
+            "That all you need is to post more times a day.",
+            "That a full-screen avatar goes viral more.",
+            "That the content got it right with the plan before the script (batch 3) and the form got it right with the newscast-style finish (batch 4)."
+          ],
+          "certa": 3,
+          "explica": "Content and form were fixed in different batches. r7ex combined the script from batch 3 with the engine from batch 4.",
+          "ref": "codigo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Go deeper",
+      "links": [
+        {
+          "t": "Guide to reel7etapas (r7e)",
+          "href": "https://inematds.github.io/reel7etapas/guia/",
+          "icone": "video"
+        },
+        {
+          "t": "Guide to r7ex (new standard)",
+          "href": "https://inematds.github.io/r7ex/guia/",
+          "icone": "video"
+        },
+        {
+          "t": "The hacker reel (r7ex, on YouTube)",
+          "href": "https://youtube.com/shorts/DG30IdeqWcg",
+          "icone": "play"
+        },
+        {
+          "t": "JARVIS reel (r7e, on YouTube)",
+          "href": "https://www.youtube.com/shorts/V92t50ceCRg",
+          "icone": "play"
+        }
+      ]
+    }
+  ]
+}
