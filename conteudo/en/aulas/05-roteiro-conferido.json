@@ -97,10 +97,10 @@
           "itens": [
             {
               "icone": "seta",
-              "t": "Only inema.club"
+              "t": "Only ARCKHÉ AI"
             }
           ],
-          "detalhe": "A short bridge from the topic to AI, and the invitation to learn at inema.club, with free courses. One destination only: no YouTube channel, no \"subscribe,\" no \"long video.\""
+          "detalhe": "A short bridge from the topic to AI, and the invitation to learn at ARCKHÉ AI, with free courses. One destination only: no YouTube channel, no \"subscribe,\" no \"long video.\""
         }
       ],
       "legenda": "Example from the finviral repository. On your channel, swap the CTA for your own destination, but keep it to one destination."
@@ -177,7 +177,7 @@
         "abas": [
           {
             "rot": "What checar.py checks",
-            "html": "<ul><li>each excerpt from the base is in the transcript of the cited video;</li><li>numbers written as digits in the speech;</li><li>images exist;</li><li>CTA to inema.club in the last line;</li><li>the niche notice sentence;</li><li>\"tu/teu/tua\" in the speech and \"gov\" with \"ponto\".</li></ul>"
+            "html": "<ul><li>each excerpt from the base is in the transcript of the cited video;</li><li>numbers written as digits in the speech;</li><li>images exist;</li><li>CTA to ARCKHÉ AI in the last line;</li><li>the niche notice sentence;</li><li>\"tu/teu/tua\" in the speech and \"gov\" with \"ponto\".</li></ul>"
           },
           {
             "rot": "SEM PAUTA",
@@ -199,7 +199,7 @@
           "pronto": "every number in the script is in the <code>base.md</code> and the gate checklist is fully checked. If any number is not there, the script goes back."
         }
       ],
-      "fonte": "The exercise asks for three facts to start with; the radars' short today requires at least five topics. Full exercise: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "The exercise asks for three facts to start with; the radars' short today requires at least five topics. Full exercise: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -223,7 +223,7 @@
           "p": "What is the best first line for a radar?",
           "opcoes": [
             "\"Hi, everyone, in this video we're going to look at the news.\"",
-            "The invitation to inema.club.",
+            "The invitation to ARCKHÉ AI.",
             "The shock line with the strongest number of the day.",
             "\"Imagine if your rent went up tomorrow.\""
           ],
@@ -244,7 +244,7 @@
           "ref": "passos"
         },
         {
-          "p": "The end of the script invites people to inema.club, to the YouTube channel, and to a long video. Is that right?",
+          "p": "The end of the script invites people to ARCKHÉ AI, to the YouTube channel, and to a long video. Is that right?",
           "opcoes": [
             "Yes: the more destinations, the better.",
             "Only if the video runs longer than 60 s.",
@@ -252,7 +252,7 @@
             "No: the closing invitation has only one destination."
           ],
           "certa": 3,
-          "explica": "On the radars, the CTA is always just inema.club. Three destinations split attention, and none gets followed.",
+          "explica": "On the radars, the CTA is always just ARCKHÉ AI. Three destinations split attention, and none gets followed.",
           "ref": "diagrama"
         }
       ]
@@ -263,12 +263,12 @@
       "links": [
         {
           "t": "finviral guide (script and review)",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         },
         {
           "t": "advviral guide",
-          "href": "https://inematds.github.io/advviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         }
       ]

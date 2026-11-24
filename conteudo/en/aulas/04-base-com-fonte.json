@@ -59,7 +59,7 @@
               "t": "Whisper large-v3"
             }
           ],
-          "detalhe": "The radars download only the audio and transcribe it on your own computer (inemavox, Whisper large-v3). Any local transcriber works. The <code>transcript.txt</code> file is the proof for everything that comes after."
+          "detalhe": "The radars download only the audio and transcribe it on your own computer (ARCKHÉvox, Whisper large-v3). Any local transcriber works. The <code>transcript.txt</code> file is the proof for everything that comes after."
         },
         {
           "icone": "arquivo",
@@ -160,7 +160,7 @@
         {
           "rot": "terminal: audio + local transcription",
           "icone": "terminal",
-          "conteudo": "yt-dlp -x --audio-format mp3 -o \"audio.%(ext)s\" \"<URL>\"\n# with inemavox (or another local transcriber):\npython transcrever_v1.py --in audio.mp3 --outdir tx --whisper-model large-v3"
+          "conteudo": "yt-dlp -x --audio-format mp3 -o \"audio.%(ext)s\" \"<URL>\"\n# with ARCKHÉvox (or another local transcriber):\npython transcrever_v1.py --in audio.mp3 --outdir tx --whisper-model large-v3"
         },
         {
           "rot": "base.md",
@@ -231,7 +231,7 @@
           "pronto": "each line has the literal excerpt in quotes and <code>confere.py</code> prints only OK."
         }
       ],
-      "fonte": "Full exercise: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "Full exercise: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -283,12 +283,12 @@
       "links": [
         {
           "t": "finviral guide (how checar.py works)",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         },
         {
           "t": "finviral repository",
-          "href": "https://github.com/inematds/finviral",
+          "href": "https://github.com/linnoff88-dev/finviral",
           "icone": "git"
         }
       ]

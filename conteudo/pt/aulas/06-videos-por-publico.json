@@ -131,7 +131,7 @@
           "sub": "-pro · 30–45 s",
           "texto": [
             "Objetivo: ligar a dor à solução.",
-            "CTA: um só, para o inema.club."
+            "CTA: um só, para o ARCKHÉ AI."
           ],
           "exemplo": {
             "rot": "Título no estúdio",
@@ -154,7 +154,7 @@
     {
       "tipo": "codigo",
       "titulo": "Os comandos e o contrato",
-      "sub": "Comandos do bot (inemaccbot). Para o seu canal, o que importa é o padrão: filtrar, ver o plano, aprovar.",
+      "sub": "Comandos do bot (ARCKHÉccbot). Para o seu canal, o que importa é o padrão: filtrar, ver o plano, aprovar.",
       "blocos": [
         {
           "rot": "chat do bot",
@@ -181,7 +181,7 @@
           },
           {
             "rot": "Variante viral",
-            "html": "<p><code>| prompt=viral</code>: alcance acima de tudo. Sem marca, sem curso e sem inema.club na fala; CTA sempre de engajamento, duração livre de 15 a 45 s. O clipe final vira só a marca, para não competir com o pedido de comentário.</p>"
+            "html": "<p><code>| prompt=viral</code>: alcance acima de tudo. Sem marca, sem curso e sem ARCKHÉ AI na fala; CTA sempre de engajamento, duração livre de 15 a 45 s. O clipe final vira só a marca, para não competir com o pedido de comentário.</p>"
           }
         ]
       }
@@ -231,7 +231,7 @@
           "pronto": "os três saíram com títulos no padrão do contrato e você sabe qual dos três trouxe mais comentários."
         }
       ],
-      "fonte": "Desafio extra de <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "Desafio extra de <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -295,12 +295,12 @@
       "links": [
         {
           "t": "Guia do promoavatar",
-          "href": "https://inematds.github.io/promoavatar/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "megafone"
         },
         {
           "t": "Guia do promoavatar3",
-          "href": "https://inematds.github.io/promoavatar3/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "megafone"
         }
       ]

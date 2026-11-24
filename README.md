@@ -1,4 +1,4 @@
-﻿# Redes no automÃ¡tico, com fonte na tela â€” curso (INEMA Learning v7.2)
+# Redes no automÃ¡tico, com fonte na tela â€” curso (ARCKHÉ Learning v7.2)
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,11 +6,11 @@
 </div>
 
 
-Curso completo do **degrau 4** da formaÃ§Ã£o [Do chat ao agente](https://inematds.github.io/do-chat-ao-agente-v72/): desenhar o canal do seu nicho com regras, base com fonte, roteiro conferido, agenda e portÃ£o antes de publicar.
+Curso completo do **degrau 4** da formaÃ§Ã£o [Do chat ao agente](https://linnoff88-dev.github.io/ desenhar o canal do seu nicho com regras, base com fonte, roteiro conferido, agenda e portÃ£o antes de publicar.
 
-**Abrir o curso:** https://inematds.github.io/do-chat-ao-agente-redes-v72/
+**Abrir o curso:** https://linnoff88-dev.github.io/
 
-**Other languages / Otros idiomas:** [English](https://inematds.github.io/do-chat-ao-agente-redes-v72/en/) Â· [EspaÃ±ol](https://inematds.github.io/do-chat-ao-agente-redes-v72/es/)
+**Other languages / Otros idiomas:** [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
 ## As 8 aulas
 
@@ -23,9 +23,9 @@ Curso completo do **degrau 4** da formaÃ§Ã£o [Do chat ao agente](https://ine
 7. Agenda com portÃ£o: o canal roda sozinho, vocÃª decide
 8. O seu canal, na ordem certa (plano com datas)
 
-Cada aula: objetivo em uma linha, diagrama clicÃ¡vel, texto curto, modelos com botÃ£o copiar, prÃ¡tica com "pronto quando" e teste comentado. A prÃ¡tica segue os exercÃ­cios de [jornada-agentes/exercicios/04-redes.md](https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md).
+Cada aula: objetivo em uma linha, diagrama clicÃ¡vel, texto curto, modelos com botÃ£o copiar, prÃ¡tica com "pronto quando" e teste comentado. A prÃ¡tica segue os exercÃ­cios de [jornada-agentes/exercicios/04-redes.md](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md).
 
-Fontes: [reel7etapas](https://inematds.github.io/reel7etapas/guia/), [r7ex](https://inematds.github.io/r7ex/guia/), [promoavatar](https://inematds.github.io/promoavatar/guia/), [promoavatar3](https://inematds.github.io/promoavatar3/guia/), [finviral](https://inematds.github.io/finviral/guia/), [saudeviral](https://inematds.github.io/saudeviral/guia/) e [advviral](https://inematds.github.io/advviral/guia/).
+Fontes: [reel7etapas](https://linnoff88-dev.github.io/ [r7ex](https://linnoff88-dev.github.io/ [promoavatar](https://linnoff88-dev.github.io/ [promoavatar3](https://linnoff88-dev.github.io/ [finviral](https://linnoff88-dev.github.io/ [saudeviral](https://linnoff88-dev.github.io/ e [advviral](https://linnoff88-dev.github.io/
 
 ## Como funciona
 
@@ -41,15 +41,15 @@ Fontes: [reel7etapas](https://inematds.github.io/reel7etapas/guia/), [r7ex](http
 python3 gerar.py && python3 validar.py --links
 ```
 
-HTML estÃ¡tico, sem build e sem backend. O progresso fica sÃ³ no navegador de quem estuda. VÃ­deos da sÃ©rie *Do chat ao agente* ([jornada-agentes](https://github.com/inematds/jornada-agentes), release `video-v2.0.0`).
+HTML estÃ¡tico, sem build e sem backend. O progresso fica sÃ³ no navegador de quem estuda. VÃ­deos da sÃ©rie *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/jornada-agentes), release `video-v2.0.0`).
 
-ConteÃºdo aberto e gratuito Â· [INEMA.CLUB](https://inema.club)
+ConteÃºdo aberto e gratuito Â· [ARCKHÉ AI](https://ARCKHÉ AI)
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/327-do-chat-ao-agente-degrau-4-redes-no-automatico-com-fonte-na-tela/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/327-do-chat-ao-agente-degrau-4-redes-no-automatico-com-fonte-na-tela/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
 ---
 

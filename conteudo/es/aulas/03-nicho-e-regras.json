@@ -216,7 +216,7 @@
           "pronto": "tienes <code>canais.md</code> y <code>regras.md</code> de tu nicho, y el criterio de elección cabe en una línea."
         }
       ],
-      "fonte": "Ejercicio completo: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "Ejercicio completo: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -280,17 +280,17 @@
       "links": [
         {
           "t": "Guía de saudeviral (regla SEM CONSENSO)",
-          "href": "https://inematds.github.io/saudeviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "escudo"
         },
         {
           "t": "Guía de advviral (neutralidad y propuestas)",
-          "href": "https://inematds.github.io/advviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         },
         {
           "t": "Guía de finviral (ranking Anbima)",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         }
       ]

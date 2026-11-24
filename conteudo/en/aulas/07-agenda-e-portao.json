@@ -257,7 +257,7 @@
           "pronto": "you went 3 days in a row without having to reject anything. Only then think about removing the gate from any step."
         }
       ],
-      "fonte": "Full exercises: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "Full exercises: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -321,12 +321,12 @@
       "links": [
         {
           "t": "finviral repository (systemd/ folder)",
-          "href": "https://github.com/inematds/finviral",
+          "href": "https://github.com/linnoff88-dev/finviral",
           "icone": "git"
         },
         {
           "t": "saudeviral guide (schedule at 05:00)",
-          "href": "https://inematds.github.io/saudeviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "escudo"
         }
       ]

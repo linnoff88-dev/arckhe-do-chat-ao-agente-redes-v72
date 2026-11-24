@@ -52,7 +52,7 @@
               "sub": "Whisper large-v3"
             }
           ],
-          "detalhe": "Lists the videos from the channels in <code>canais.json</code> (metadata only, through yt-dlp), downloads the audio, and transcribes it on your own computer with inemavox (Whisper large-v3). No paid API in this step."
+          "detalhe": "Lists the videos from the channels in <code>canais.json</code> (metadata only, through yt-dlp), downloads the audio, and transcribes it on your own computer with ARCKHÉvox (Whisper large-v3). No paid API in this step."
         },
         {
           "icone": "arquivo",
@@ -147,7 +147,7 @@
     {
       "tipo": "passos",
       "titulo": "Which tool does what",
-      "sub": "Tap each one. All of them are open INEMA repositories.",
+      "sub": "Tap each one. All of them are open ARCKHÉ repositories.",
       "passos": [
         {
           "titulo": "r7e and r7ex",
@@ -219,7 +219,7 @@
           },
           {
             "rot": "What stays the same",
-            "html": "<p>Collection by transcript, <code>base.md</code> with a literal excerpt, script by <code>claude -p</code> on the subscription, checking by <code>checar.py</code>, avatar by the studio, frame 0 with the date and the strongest number, a comment hook, and a CTA to inema.club.</p><p>The schedules are different so they don't compete for the GPU and HeyGen.</p>"
+            "html": "<p>Collection by transcript, <code>base.md</code> with a literal excerpt, script by <code>claude -p</code> on the subscription, checking by <code>checar.py</code>, avatar by the studio, frame 0 with the date and the strongest number, a comment hook, and a CTA to ARCKHÉ AI.</p><p>The schedules are different so they don't compete for the GPU and HeyGen.</p>"
           }
         ]
       }
@@ -292,22 +292,22 @@
       "links": [
         {
           "t": "finviral guide",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         },
         {
           "t": "saudeviral guide",
-          "href": "https://inematds.github.io/saudeviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "escudo"
         },
         {
           "t": "advviral guide",
-          "href": "https://inematds.github.io/advviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         },
         {
           "t": "Course overview (step 4 lesson)",
-          "href": "https://inematds.github.io/do-chat-ao-agente-v72/en/aulas/redes/index.html",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         }
       ]

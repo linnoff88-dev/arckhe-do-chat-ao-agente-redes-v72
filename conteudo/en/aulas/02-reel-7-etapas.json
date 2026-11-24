@@ -51,7 +51,7 @@
               "t": "Score 0–10"
             }
           ],
-          "detalhe": "Person, what they want, hook with a number or fact, potential score, and destination on inema.club. Below 7, change the angle or the topic before writing any spoken line.",
+          "detalhe": "Person, what they want, hook with a number or fact, potential score, and destination on ARCKHÉ AI. Below 7, change the angle or the topic before writing any spoken line.",
           "forte": true
         },
         {
@@ -189,11 +189,11 @@
           "titulo": "Comment",
           "sub": "one small action",
           "texto": [
-            "The fixed closing leads to inema.club and asks for a comment. In the reel7etapas the request is \"comment WORD\"; in the r7ex, \"ask me for the link\"."
+            "The fixed closing leads to ARCKHÉ AI and asks for a comment. In the reel7etapas the request is \"comment WORD\"; in the r7ex, \"ask me for the link\"."
           ],
           "exemplo": {
             "rot": "Spoken line",
-            "texto": "It's all on inema dot club. Or ask me for the link here in the comments."
+            "texto": "It's all on ARCKHÉ dot club. Or ask me for the link here in the comments."
           }
         }
       ]
@@ -246,7 +246,7 @@
           "pronto": "you read it aloud in under 45 s, the plan score is 7 or higher, and the first sentence already hooks (in the r7ex standard: the trigger with a number or fact)."
         }
       ],
-      "fonte": "The original exercise list says \"the first sentence already states the gain\". The r7ex standard (10/18/2026) swapped the gain for the trigger with a number in the hook, after batches with no views. Exercises: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "The original exercise list says \"the first sentence already states the gain\". The r7ex standard (10/18/2026) swapped the gain for the trigger with a number in the hook, after batches with no views. Exercises: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -310,12 +310,12 @@
       "links": [
         {
           "t": "Guide to reel7etapas (r7e)",
-          "href": "https://inematds.github.io/reel7etapas/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Guide to r7ex (new standard)",
-          "href": "https://inematds.github.io/r7ex/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {

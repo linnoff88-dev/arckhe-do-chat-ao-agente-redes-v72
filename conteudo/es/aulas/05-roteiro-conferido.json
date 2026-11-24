@@ -97,10 +97,10 @@
           "itens": [
             {
               "icone": "seta",
-              "t": "Solo inema.club"
+              "t": "Solo ARCKHÉ AI"
             }
           ],
-          "detalhe": "Un puente corto del tema hacia la IA y la invitación a aprender en inema.club, con cursos gratuitos. Un solo destino: sin canal de YouTube, sin \"suscríbete\", sin \"video largo\"."
+          "detalhe": "Un puente corto del tema hacia la IA y la invitación a aprender en ARCKHÉ AI, con cursos gratuitos. Un solo destino: sin canal de YouTube, sin \"suscríbete\", sin \"video largo\"."
         }
       ],
       "legenda": "Ejemplo del repositorio finviral. En tu canal, cambia el CTA por tu destino, pero mantén un solo destino."
@@ -177,7 +177,7 @@
         "abas": [
           {
             "rot": "Lo que verifica el checar.py",
-            "html": "<ul><li>cada fragmento de la base está en la transcripción del video citado;</li><li>número en cifras en el habla;</li><li>las imágenes existen;</li><li>CTA a inema.club en la última frase;</li><li>la frase del aviso del nicho;</li><li>\"tu/teu/tua\" en el habla y \"gov\" con \"ponto\".</li></ul>"
+            "html": "<ul><li>cada fragmento de la base está en la transcripción del video citado;</li><li>número en cifras en el habla;</li><li>las imágenes existen;</li><li>CTA a ARCKHÉ AI en la última frase;</li><li>la frase del aviso del nicho;</li><li>\"tu/teu/tua\" en el habla y \"gov\" con \"ponto\".</li></ul>"
           },
           {
             "rot": "SEM PAUTA",
@@ -199,7 +199,7 @@
           "pronto": "todo número del guion está en la <code>base.md</code> y la lista de la compuerta está toda marcada. Si algún número no está, el guion volvió."
         }
       ],
-      "fonte": "El ejercicio pide tres hechos para empezar; el corto de los radares hoy exige al menos cinco temas. Ejercicio completo: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "El ejercicio pide tres hechos para empezar; el corto de los radares hoy exige al menos cinco temas. Ejercicio completo: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -223,7 +223,7 @@
           "p": "¿Cuál es la mejor primera frase de un radar?",
           "opcoes": [
             "\"Olá, pessoal, neste vídeo vamos ver as notícias.\"",
-            "La invitación a inema.club.",
+            "La invitación a ARCKHÉ AI.",
             "La frase de impacto con el número más fuerte del día.",
             "\"Imagina que tu alquiler subiera mañana.\""
           ],
@@ -244,7 +244,7 @@
           "ref": "passos"
         },
         {
-          "p": "El final del guion invita a inema.club, al canal de YouTube y a un video largo. ¿Está bien?",
+          "p": "El final del guion invita a ARCKHÉ AI, al canal de YouTube y a un video largo. ¿Está bien?",
           "opcoes": [
             "Sí: cuantos más destinos, mejor.",
             "Solo si el video pasa de 60 s.",
@@ -252,7 +252,7 @@
             "No: la invitación final tiene un solo destino."
           ],
           "certa": 3,
-          "explica": "En los radares, el CTA es siempre solo inema.club. Tres destinos dividen la atención y ninguno se sigue.",
+          "explica": "En los radares, el CTA es siempre solo ARCKHÉ AI. Tres destinos dividen la atención y ninguno se sigue.",
           "ref": "diagrama"
         }
       ]
@@ -263,12 +263,12 @@
       "links": [
         {
           "t": "Guía de finviral (guion y revisión)",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         },
         {
           "t": "Guía de advviral",
-          "href": "https://inematds.github.io/advviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         }
       ]

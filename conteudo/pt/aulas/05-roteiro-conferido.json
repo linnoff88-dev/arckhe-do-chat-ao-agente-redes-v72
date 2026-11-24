@@ -97,10 +97,10 @@
           "itens": [
             {
               "icone": "seta",
-              "t": "Só o inema.club"
+              "t": "Só o ARCKHÉ AI"
             }
           ],
-          "detalhe": "Uma ponte curta do tema para a IA e o convite para aprender no inema.club, com cursos gratuitos. Um destino só: sem canal do YouTube, sem \"se inscreva\", sem \"vídeo longo\"."
+          "detalhe": "Uma ponte curta do tema para a IA e o convite para aprender no ARCKHÉ AI, com cursos gratuitos. Um destino só: sem canal do YouTube, sem \"se inscreva\", sem \"vídeo longo\"."
         }
       ],
       "legenda": "Exemplo do repositório finviral. No seu canal, troque o CTA pelo seu destino, mas mantenha um destino só."
@@ -177,7 +177,7 @@
         "abas": [
           {
             "rot": "O que o checar.py confere",
-            "html": "<ul><li>cada trecho da base está na transcrição do vídeo citado;</li><li>número em algarismo na fala;</li><li>imagens existem;</li><li>CTA para o inema.club na última fala;</li><li>a frase do aviso do nicho;</li><li>\"tu/teu/tua\" na fala e \"gov\" com \"ponto\".</li></ul>"
+            "html": "<ul><li>cada trecho da base está na transcrição do vídeo citado;</li><li>número em algarismo na fala;</li><li>imagens existem;</li><li>CTA para o ARCKHÉ AI na última fala;</li><li>a frase do aviso do nicho;</li><li>\"tu/teu/tua\" na fala e \"gov\" com \"ponto\".</li></ul>"
           },
           {
             "rot": "SEM PAUTA",
@@ -199,7 +199,7 @@
           "pronto": "todo número do roteiro está na <code>base.md</code> e a lista do portão está toda marcada. Se algum número não estiver, o roteiro voltou."
         }
       ],
-      "fonte": "O exercício pede três fatos para começar; o curto dos radares hoje exige pelo menos cinco assuntos. Exercício completo: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "O exercício pede três fatos para começar; o curto dos radares hoje exige pelo menos cinco assuntos. Exercício completo: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -223,7 +223,7 @@
           "p": "Qual é a melhor primeira fala de um radar?",
           "opcoes": [
             "\"Olá, pessoal, neste vídeo vamos ver as notícias.\"",
-            "O convite para o inema.club.",
+            "O convite para o ARCKHÉ AI.",
             "A frase-choque com o número mais forte do dia.",
             "\"Imagine se o seu aluguel subisse amanhã.\""
           ],
@@ -244,7 +244,7 @@
           "ref": "passos"
         },
         {
-          "p": "O fim do roteiro convida para o inema.club, para o canal do YouTube e para um vídeo longo. Está certo?",
+          "p": "O fim do roteiro convida para o ARCKHÉ AI, para o canal do YouTube e para um vídeo longo. Está certo?",
           "opcoes": [
             "Sim: quanto mais destinos, melhor.",
             "Só se o vídeo passar de 60 s.",
@@ -252,7 +252,7 @@
             "Não: o convite final tem um destino só."
           ],
           "certa": 3,
-          "explica": "Nos radares, o CTA é sempre só o inema.club. Três destinos dividem a atenção e nenhum é seguido.",
+          "explica": "Nos radares, o CTA é sempre só o ARCKHÉ AI. Três destinos dividem a atenção e nenhum é seguido.",
           "ref": "diagrama"
         }
       ]
@@ -263,12 +263,12 @@
       "links": [
         {
           "t": "Guia do finviral (roteiro e conferência)",
-          "href": "https://inematds.github.io/finviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "grafico"
         },
         {
           "t": "Guia do advviral",
-          "href": "https://inematds.github.io/advviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         }
       ]

@@ -51,7 +51,7 @@
               "t": "Nota 0–10"
             }
           ],
-          "detalhe": "Persona, lo que quiere, gancho con número o dato, nota de potencial y destino en inema.club. Por debajo de 7, cambia el ángulo o el tema antes de escribir cualquier línea de voz.",
+          "detalhe": "Persona, lo que quiere, gancho con número o dato, nota de potencial y destino en ARCKHÉ AI. Por debajo de 7, cambia el ángulo o el tema antes de escribir cualquier línea de voz.",
           "forte": true
         },
         {
@@ -189,11 +189,11 @@
           "titulo": "Comentario",
           "sub": "una acción pequeña",
           "texto": [
-            "El cierre fijo lleva a inema.club y pide un comentario. En el reel7etapas el pedido es \"comenta PALABRA\"; en el r7ex, \"pídeme el link\"."
+            "El cierre fijo lleva a ARCKHÉ AI y pide un comentario. En el reel7etapas el pedido es \"comenta PALABRA\"; en el r7ex, \"pídeme el link\"."
           ],
           "exemplo": {
             "rot": "Voz",
-            "texto": "Todo está en inema punto club. O pídeme el link aquí en los comentarios."
+            "texto": "Todo está en ARCKHÉ punto club. O pídeme el link aquí en los comentarios."
           }
         }
       ]
@@ -246,7 +246,7 @@
           "pronto": "lo lees en voz alta en menos de 45 s, la nota del plan es 7 o más y la primera frase ya engancha (en el estándar r7ex: el gatillo con un número o dato)."
         }
       ],
-      "fonte": "La lista de ejercicios original dice \"la primera frase ya dice la ganancia\". El estándar r7ex (18/10/2026) cambió la ganancia por el gatillo con número en el gancho, después de lotes sin visualizaciones. Ejercicios: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "La lista de ejercicios original dice \"la primera frase ya dice la ganancia\". El estándar r7ex (18/10/2026) cambió la ganancia por el gatillo con número en el gancho, después de lotes sin visualizaciones. Ejercicios: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -310,12 +310,12 @@
       "links": [
         {
           "t": "Guía del reel7etapas (r7e)",
-          "href": "https://inematds.github.io/reel7etapas/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Guía del r7ex (estándar nuevo)",
-          "href": "https://inematds.github.io/r7ex/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {

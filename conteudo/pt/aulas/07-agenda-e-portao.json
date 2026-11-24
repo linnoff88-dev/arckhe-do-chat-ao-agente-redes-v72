@@ -257,7 +257,7 @@
           "pronto": "você passou 3 dias seguidos sem precisar recusar. Só então pense em tirar o portão de alguma etapa."
         }
       ],
-      "fonte": "Exercícios completos: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "Exercícios completos: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -321,12 +321,12 @@
       "links": [
         {
           "t": "Repositório do finviral (pasta systemd/)",
-          "href": "https://github.com/inematds/finviral",
+          "href": "https://github.com/linnoff88-dev/finviral",
           "icone": "git"
         },
         {
           "t": "Guia do saudeviral (agenda às 05:00)",
-          "href": "https://inematds.github.io/saudeviral/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "escudo"
         }
       ]

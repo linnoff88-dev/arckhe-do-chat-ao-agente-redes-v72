@@ -51,7 +51,7 @@
               "t": "Nota 0–10"
             }
           ],
-          "detalhe": "Pessoa, o que ela quer, gancho com número ou fato, nota de potencial e destino no inema.club. Abaixo de 7, troque o ângulo ou o tema antes de escrever qualquer fala.",
+          "detalhe": "Pessoa, o que ela quer, gancho com número ou fato, nota de potencial e destino no ARCKHÉ AI. Abaixo de 7, troque o ângulo ou o tema antes de escrever qualquer fala.",
           "forte": true
         },
         {
@@ -189,11 +189,11 @@
           "titulo": "Comentário",
           "sub": "uma ação pequena",
           "texto": [
-            "O fecho fixo leva ao inema.club e pede um comentário. No reel7etapas o pedido é \"comenta PALAVRA\"; no r7ex, \"me pede o link\"."
+            "O fecho fixo leva ao ARCKHÉ AI e pede um comentário. No reel7etapas o pedido é \"comenta PALAVRA\"; no r7ex, \"me pede o link\"."
           ],
           "exemplo": {
             "rot": "Fala",
-            "texto": "Tá tudo no inema ponto club. Ou me pede o link aqui nos comentários."
+            "texto": "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
           }
         }
       ]
@@ -246,7 +246,7 @@
           "pronto": "você lê em voz alta em menos de 45 s, a nota do plano é 7 ou mais e a primeira frase já prende (no padrão r7ex: o gatilho com um número ou fato)."
         }
       ],
-      "fonte": "A lista de exercícios original diz \"a primeira frase já diz o ganho\". O padrão r7ex (18/10/2026) trocou o ganho pelo gatilho com número no gancho, depois de lotes sem visualização. Exercícios: <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
+      "fonte": "A lista de exercícios original diz \"a primeira frase já diz o ganho\". O padrão r7ex (18/10/2026) trocou o ganho pelo gatilho com número no gancho, depois de lotes sem visualização. Exercícios: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
     },
     {
       "tipo": "quiz",
@@ -310,12 +310,12 @@
       "links": [
         {
           "t": "Guia do reel7etapas (r7e)",
-          "href": "https://inematds.github.io/reel7etapas/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
           "t": "Guia do r7ex (padrão novo)",
-          "href": "https://inematds.github.io/r7ex/guia/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "video"
         },
         {
