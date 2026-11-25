@@ -7,7 +7,7 @@
   "minutos": 17,
   "hero_alt": "Celular vertical mostrando um número grande animado com a linha de fonte embaixo.",
   "lead": "Com a base pronta, o agente escreve o roteiro, e só com o que está na base. O radar abre com a data e o número mais forte, conta cada assunto com a ficha de quem disse, termina com uma pergunta e o convite. Antes de virar vídeo, o roteiro passa pela conferência: número fora da base, o roteiro volta.",
-  "objetivo": "pedir ao agente um roteiro de 60 s a partir da base.md e devolvê-lo sempre que um número não estiver na base.",
+  "objetivo": "pedir ao agente um roteiro de 60 s a partir da base.md e devolvê-lo sempre que um número nêo estiver na base.",
   "competencias": [
     "roteiro-com-fonte",
     "fala-para-avatar",
@@ -60,7 +60,7 @@
               "t": "Um item por assunto"
             }
           ],
-          "detalhe": "Logo depois, uma caixa com os assuntos que vêm, um item curto por assunto. No curto dos radares são pelo menos cinco assuntos, de influenciadores diferentes sempre que der, o mais forte primeiro."
+          "detalhe": "Logo depois, uma caixa com os assuntos que vêm, um item curto por assunto. No curto dos radares sêo pelo menos cinco assuntos, de influenciadores diferentes sempre que der, o mais forte primeiro."
         },
         {
           "icone": "usuario",
@@ -88,7 +88,7 @@
               "t": "Aviso do nicho na fonte"
             }
           ],
-          "detalhe": "A penúltima fala pergunta de onde a pessoa está assistindo e como é a situação na cidade dela. A fonte dessa cena traz o aviso do nicho, como \"Não é recomendação de investimento\"."
+          "detalhe": "A penúltima fala pergunta de onde a pessoa está assistindo e como é a situaçêo na cidade dela. A fonte dessa cena traz o aviso do nicho, como \"Nêo é recomendaçêo de investimento\"."
         },
         {
           "icone": "megafone",
@@ -147,29 +147,29 @@
           "titulo": "Âncora sem número",
           "sub": "o tempo da tela",
           "texto": [
-            "Cada visual entra numa palavra comum da fala (a âncora), nunca num número: a transcrição do avatar escreve número em algarismo e a âncora não casaria."
+            "Cada visual entra numa palavra comum da fala (a âncora), nunca num número: a transcriçêo do avatar escreve número em algarismo e a âncora nêo casaria."
           ],
           "exemplo": {
             "rot": "Âncora",
-            "texto": "\"aluguel\" sim · \"doze\" não"
+            "texto": "\"aluguel\" sim · \"doze\" nêo"
           }
         }
       ]
     },
     {
       "tipo": "codigo",
-      "titulo": "O pedido do roteiro e a lista do portão",
+      "titulo": "O pedido do roteiro e a lista do portêo",
       "sub": "Cole a sua base.md e as suas regras no pedido. Depois confira com a lista.",
       "blocos": [
         {
           "rot": "pedido ao agente",
           "icone": "chat",
-          "conteudo": "Escreva o roteiro de um vídeo vertical de 60 segundos usando SÓ os\nnúmeros e fatos da base.md abaixo. Não use a internet nem outra fonte.\n\nEstrutura:\n1. Abertura: a frase-choque com o número mais forte (nunca \"Imagine\",\n   \"Olá\" ou \"Neste vídeo\").\n2. Três fatos, cada um com quem disse, o vídeo e a data na tela.\n3. O aviso obrigatório do nicho (está em regras.md).\n4. Uma pergunta que chama comentário.\n5. O convite final, para um destino só.\n\nRegras: trate por \"você\"; números e anos por extenso na fala; todo\nnúmero mostrado precisa estar na base.md. Se a base não tiver material\nsuficiente, responda só SEM PAUTA e o motivo.\n\n<cole a base.md>\n<cole a regras.md>"
+          "conteudo": "Escreva o roteiro de um vídeo vertical de 60 segundos usando SÓ os\nnúmeros e fatos da base.md abaixo. Nêo use a internet nem outra fonte.\n\nEstrutura:\n1. Abertura: a frase-choque com o número mais forte (nunca \"Imagine\",\n   \"Olá\" ou \"Neste vídeo\").\n2. Três fatos, cada um com quem disse, o vídeo e a data na tela.\n3. O aviso obrigatório do nicho (está em regras.md).\n4. Uma pergunta que chama comentário.\n5. O convite final, para um destino só.\n\nRegras: trate por \"você\"; números e anos por extenso na fala; todo\nnúmero mostrado precisa estar na base.md. Se a base nêo tiver material\nsuficiente, responda só SEM PAUTA e o motivo.\n\n<cole a base.md>\n<cole a regras.md>"
         },
         {
           "rot": "portao-roteiro.md",
           "icone": "portao",
-          "conteudo": "- [ ] Todo número da tela está na base.md (com trecho literal)\n- [ ] Nenhum número em algarismo na fala\n- [ ] Abertura com o número mais forte, sem \"Imagine/Olá/Neste vídeo\"\n- [ ] Fonte (canal, data, título) em toda cena com fato\n- [ ] Aviso obrigatório do nicho presente\n- [ ] Trata por \"você\"\n- [ ] Penúltima fala: pergunta de comentário\n- [ ] Um destino só no convite final\n\nReprovou: o roteiro volta uma vez. Reprovou de novo: não sai vídeo hoje."
+          "conteudo": "- [ ] Todo número da tela está na base.md (com trecho literal)\n- [ ] Nenhum número em algarismo na fala\n- [ ] Abertura com o número mais forte, sem \"Imagine/Olá/Neste vídeo\"\n- [ ] Fonte (canal, data, título) em toda cena com fato\n- [ ] Aviso obrigatório do nicho presente\n- [ ] Trata por \"você\"\n- [ ] Penúltima fala: pergunta de comentário\n- [ ] Um destino só no convite final\n\nReprovou: o roteiro volta uma vez. Reprovou de novo: nêo sai vídeo hoje."
         }
       ],
       "saida": {
@@ -177,11 +177,11 @@
         "abas": [
           {
             "rot": "O que o checar.py confere",
-            "html": "<ul><li>cada trecho da base está na transcrição do vídeo citado;</li><li>número em algarismo na fala;</li><li>imagens existem;</li><li>CTA para o ARCKHÉ AI na última fala;</li><li>a frase do aviso do nicho;</li><li>\"tu/teu/tua\" na fala e \"gov\" com \"ponto\".</li></ul>"
+            "html": "<ul><li>cada trecho da base está na transcriçêo do vídeo citado;</li><li>número em algarismo na fala;</li><li>imagens existem;</li><li>CTA para o ARCKHÉ AI na última fala;</li><li>a frase do aviso do nicho;</li><li>\"tu/teu/tua\" na fala e \"gov\" com \"ponto\".</li></ul>"
           },
           {
             "rot": "SEM PAUTA",
-            "html": "<p>O prompt dos radares manda gravar todos os arquivos <b>ou só</b> o <code>SEM_PAUTA.txt</code>. Quando não há material, o bot recebe \"sem pauta\" e o motivo. É melhor do que forçar um vídeo fraco.</p>"
+            "html": "<p>O prompt dos radares manda gravar todos os arquivos <b>ou só</b> o <code>SEM_PAUTA.txt</code>. Quando nêo há material, o bot recebe \"sem pauta\" e o motivo. É melhor do que forçar um vídeo fraco.</p>"
           }
         ]
       }
@@ -195,8 +195,8 @@
           "id": "e4",
           "titulo": "E4 · Roteiro de 60 s com fonte na tela",
           "min": "30 min",
-          "texto": "Peça ao agente o roteiro com o pedido acima: número mais forte na abertura, três fatos com quem disse, o aviso do nicho e o convite. Confira com a lista do portão e devolva o que falhar.",
-          "pronto": "todo número do roteiro está na <code>base.md</code> e a lista do portão está toda marcada. Se algum número não estiver, o roteiro voltou."
+          "texto": "Peça ao agente o roteiro com o pedido acima: número mais forte na abertura, três fatos com quem disse, o aviso do nicho e o convite. Confira com a lista do portêo e devolva o que falhar.",
+          "pronto": "todo número do roteiro está na <code>base.md</code> e a lista do portêo está toda marcada. Se algum número nêo estiver, o roteiro voltou."
         }
       ],
       "fonte": "O exercício pede três fatos para começar; o curto dos radares hoje exige pelo menos cinco assuntos. Exercício completo: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
@@ -204,10 +204,10 @@
     {
       "tipo": "quiz",
       "titulo": "Teste o que aprendeu",
-      "sub": "A explicação aparece depois da sua resposta.",
+      "sub": "A explicaçêo aparece depois da sua resposta.",
       "perguntas": [
         {
-          "p": "O roteiro traz um número que não está na base.md. O que fazer?",
+          "p": "O roteiro traz um número que nêo está na base.md. O que fazer?",
           "opcoes": [
             "Devolver o roteiro: todo número precisa estar na base, com trecho literal.",
             "Tirar a fonte da tela.",
@@ -215,7 +215,7 @@
             "Publicar, se o número parecer certo."
           ],
           "certa": 0,
-          "explica": "A regra do E4: todo número do roteiro está na base.md. Se não estiver, o roteiro volta.",
+          "explica": "A regra do E4: todo número do roteiro está na base.md. Se nêo estiver, o roteiro volta.",
           "cert": true,
           "ref": "codigo"
         },
@@ -225,10 +225,10 @@
             "\"Olá, pessoal, neste vídeo vamos ver as notícias.\"",
             "O convite para o ARCKHÉ AI.",
             "A frase-choque com o número mais forte do dia.",
-            "\"Imagine se o seu aluguel subisse amanhã.\""
+            "\"Imagine se o seu aluguel subisse amanhê.\""
           ],
           "certa": 2,
-          "explica": "O quadro 0 já mostra a data e o número; a primeira fala é a frase-choque dele. \"Olá\", \"Imagine\" e \"Neste vídeo\" são proibidos na abertura.",
+          "explica": "O quadro 0 já mostra a data e o número; a primeira fala é a frase-choque dele. \"Olá\", \"Imagine\" e \"Neste vídeo\" sêo proibidos na abertura.",
           "ref": "diagrama"
         },
         {
@@ -236,11 +236,11 @@
           "opcoes": [
             "Porque número dá azar.",
             "Porque a âncora tem que ser o nome da pessoa.",
-            "Porque número não aparece na tela.",
-            "Porque a transcrição do avatar escreve número em algarismo e a âncora por extenso não casaria."
+            "Porque número nêo aparece na tela.",
+            "Porque a transcriçêo do avatar escreve número em algarismo e a âncora por extenso nêo casaria."
           ],
           "certa": 3,
-          "explica": "A fala diz \"doze\", a transcrição escreve \"12\". Uma palavra comum, como \"aluguel\", casa sempre.",
+          "explica": "A fala diz \"doze\", a transcriçêo escreve \"12\". Uma palavra comum, como \"aluguel\", casa sempre.",
           "ref": "passos"
         },
         {
@@ -249,10 +249,10 @@
             "Sim: quanto mais destinos, melhor.",
             "Só se o vídeo passar de 60 s.",
             "Sim, desde que seja rápido.",
-            "Não: o convite final tem um destino só."
+            "Nêo: o convite final tem um destino só."
           ],
           "certa": 3,
-          "explica": "Nos radares, o CTA é sempre só o ARCKHÉ AI. Três destinos dividem a atenção e nenhum é seguido.",
+          "explica": "Nos radares, o CTA é sempre só o ARCKHÉ AI. Três destinos dividem a atençêo e nenhum é seguido.",
           "ref": "diagrama"
         }
       ]

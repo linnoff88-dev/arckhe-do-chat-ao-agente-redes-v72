@@ -6,7 +6,7 @@
   "menu": "Plano",
   "minutos": 12,
   "hero_alt": "Mesa organizada com um caderno de planejamento aberto, um calendário e um celular vertical apoiado.",
-  "lead": "Você viu a esteira inteira. Agora junte as peças na ordem em que elas dependem uma da outra: o reel no papel, as regras, a base, o roteiro conferido, a agenda e a semana com portão. Gere o seu plano com datas e volte à visão geral da formação para ver como este degrau se apoia nos outros três.",
+  "lead": "Você viu a esteira inteira. Agora junte as peças na ordem em que elas dependem uma da outra: o reel no papel, as regras, a base, o roteiro conferido, a agenda e a semana com portêo. Gere o seu plano com datas e volte à visêo geral da formaçêo para ver como este degrau se apoia nos outros três.",
   "objetivo": "sair com um plano datado dos 7 exercícios do degrau 4 e saber dizer, em cada etapa, o que prova que ela ficou pronta.",
   "competencias": [
     "plano-do-canal",
@@ -27,7 +27,7 @@
     },
     {
       "icone": "seta",
-      "t": "Onde este degrau se encaixa na formação"
+      "t": "Onde este degrau se encaixa na formaçêo"
     }
   ],
   "secoes": [
@@ -59,7 +59,7 @@
           "icone": "chat",
           "titulo": "Roteiro conferido",
           "sub": "aula 5 · E4",
-          "detalhe": "O roteiro de 60 s pedido ao agente. Prova: todo número está na base e a lista do portão está marcada."
+          "detalhe": "O roteiro de 60 s pedido ao agente. Prova: todo número está na base e a lista do portêo está marcada."
         },
         {
           "icone": "relogio",
@@ -69,12 +69,12 @@
         },
         {
           "icone": "portao",
-          "titulo": "Semana com portão",
+          "titulo": "Semana com portêo",
           "sub": "aula 7 · E6",
           "detalhe": "Uma semana aprovando cada vídeo, com as recusas virando regras. Prova: 3 dias seguidos sem recusar."
         }
       ],
-      "legenda": "O desafio extra (3 vídeos para o mesmo público, aula 6) entra quando o E4 estiver pronto. Ele não depende da agenda."
+      "legenda": "O desafio extra (3 vídeos para o mesmo público, aula 6) entra quando o E4 estiver pronto. Ele nêo depende da agenda."
     },
     {
       "tipo": "gerador",
@@ -104,7 +104,7 @@
           "aula": "videos-por-publico"
         },
         {
-          "titulo": "Agenda e portão",
+          "titulo": "Agenda e portêo",
           "aula": "agenda-e-portao"
         }
       ],
@@ -128,21 +128,21 @@
       "itens": [
         {
           "t": "Fonte antes do vídeo",
-          "texto": "Todo número da tela tem quem disse, o vídeo e o trecho literal. Se não tem, não entra."
+          "texto": "Todo número da tela tem quem disse, o vídeo e o trecho literal. Se nêo tem, nêo entra."
         },
         {
           "t": "Barato antes do caro",
-          "texto": "Plano, texto e conferência vêm antes de avatar e render. O portão fica onde o gasto começa."
+          "texto": "Plano, texto e conferência vêm antes de avatar e render. O portêo fica onde o gasto começa."
         },
         {
           "t": "Recusa vira regra",
-          "texto": "A agenda roda sozinha, mas cada recusa sua vira uma linha em regras.md. O portão só sai quando as recusas param."
+          "texto": "A agenda roda sozinha, mas cada recusa sua vira uma linha em regras.md. O portêo só sai quando as recusas param."
         }
       ]
     },
     {
       "tipo": "video",
-      "titulo": "A formação inteira em vídeo",
+      "titulo": "A formaçêo inteira em vídeo",
       "sub": "Onde este degrau entra: terminal, assistente, filas e redes.",
       "chave": "jornada-ia"
     },
@@ -154,13 +154,13 @@
         {
           "p": "Qual destas ordens respeita a dependência entre as peças?",
           "opcoes": [
-            "Semana com portão → regras → base.",
+            "Semana com portêo → regras → base.",
             "Roteiro → agenda → regras → base.",
             "Agenda → base → regras → roteiro.",
-            "Regras → base → roteiro conferido → agenda → semana com portão."
+            "Regras → base → roteiro conferido → agenda → semana com portêo."
           ],
           "certa": 3,
-          "explica": "A base depende das referências e das regras; o roteiro depende da base; a agenda só faz sentido com o roteiro conferido; o portão vem por último, com a agenda rodando.",
+          "explica": "A base depende das referências e das regras; o roteiro depende da base; a agenda só faz sentido com o roteiro conferido; o portêo vem por último, com a agenda rodando.",
           "cert": true,
           "ref": "diagrama"
         },
@@ -168,24 +168,24 @@
           "p": "O que prova que a sua base com fonte está pronta?",
           "opcoes": [
             "O agente disse que está boa.",
-            "O conferidor acha cada trecho na transcrição (só OK).",
+            "O conferidor acha cada trecho na transcriçêo (só OK).",
             "Ela tem mais de 20 linhas.",
             "Os números parecem razoáveis."
           ],
           "certa": 1,
-          "explica": "Pronto quando é verificável: o script procura cada trecho na transcrição. Opinião, sua ou do agente, não é prova.",
+          "explica": "Pronto quando é verificável: o script procura cada trecho na transcriçêo. Opiniêo, sua ou do agente, nêo é prova.",
           "ref": "diagrama"
         },
         {
-          "p": "Onde o portão protege mais dinheiro e tempo?",
+          "p": "Onde o portêo protege mais dinheiro e tempo?",
           "opcoes": [
-            "Antes do avatar e do render, que custam e não se desfazem.",
-            "Depois da publicação.",
+            "Antes do avatar e do render, que custam e nêo se desfazem.",
+            "Depois da publicaçêo.",
             "Na escolha da música.",
             "Em nenhum lugar: é só formalidade."
           ],
           "certa": 0,
-          "explica": "Nos promoavatar, o primeiro portão protege o gasto de avatar e o segundo, o de render. O texto é a parte barata de errar.",
+          "explica": "Nos promoavatar, o primeiro portêo protege o gasto de avatar e o segundo, o de render. O texto é a parte barata de errar.",
           "ref": "resumo"
         }
       ]
@@ -195,17 +195,17 @@
       "titulo": "Continue por aqui",
       "links": [
         {
-          "t": "Visão geral da formação Do chat ao agente",
+          "t": "Visêo geral da formaçêo Do chat ao agente",
           "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         },
         {
-          "t": "Os 23 exercícios da formação",
+          "t": "Os 23 exercícios da formaçêo",
           "href": "https://linnoff88-dev.github.io/
           "icone": "lista"
         },
         {
-          "t": "Área da formação no eventos",
+          "t": "Área da formaçêo no eventos",
           "href": "https://eventos.ARCKHÉ.pro/do-chat-ao-agente/",
           "icone": "alvo"
         },

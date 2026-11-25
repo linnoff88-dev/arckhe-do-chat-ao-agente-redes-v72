@@ -114,7 +114,7 @@
           ],
           "exemplo": {
             "rot": "Fragmento",
-            "texto": "\"o aluguel médio aqui na região subiu doze por cento em um ano\""
+            "texto": "\"o aluguel médio aqui na regiêo subiu doze por cento em um ano\""
           }
         },
         {
@@ -125,7 +125,7 @@
           ],
           "exemplo": {
             "rot": "Fragmento",
-            "texto": "\"o valor médio do aluguel na região aumentou 12% no último ano\""
+            "texto": "\"o valor médio do aluguel na regiêo aumentou 12% no último ano\""
           }
         },
         {
@@ -178,7 +178,7 @@
         "abas": [
           {
             "rot": "Salida",
-            "html": "<pre>OK   o aluguel médio aqui na região subiu doze por cento em um ano\nFORA o valor médio do aluguel na região aumentou 12% no último ano</pre><p>Una línea FORA: corrígela copiando de nuevo de la transcripción. El <code>checar.py</code> de los radares hace lo mismo para cada video citado.</p>"
+            "html": "<pre>OK   o aluguel médio aqui na regiêo subiu doze por cento em um ano\nFORA o valor médio do aluguel na regiêo aumentou 12% no último ano</pre><p>Una línea FORA: corrígela copiando de nuevo de la transcripción. El <code>checar.py</code> de los radares hace lo mismo para cada video citado.</p>"
           },
           {
             "rot": "Por qué normalizar",

@@ -5,7 +5,7 @@
   "titulo_curto": "A esteira do canal",
   "menu": "Esteira",
   "minutos": 15,
-  "hero_alt": "Bancada com monitores mostrando transcrição, tabela de fontes e um vídeo vertical sendo montado.",
+  "hero_alt": "Bancada com monitores mostrando transcriçêo, tabela de fontes e um vídeo vertical sendo montado.",
   "lead": "Os radares finviral, saudeviral e advviral fazem sozinhos um vídeo por dia sobre o que os maiores do nicho publicaram, com a fonte de cada número na tela. O r7e e o promoavatar fazem o reel e os vídeos por público. Antes de montar o seu, veja a esteira inteira e o papel de cada ferramenta.",
   "objetivo": "explicar as seis estações da esteira de um canal com fonte e escolher por qual ferramenta o seu canal começa.",
   "competencias": [
@@ -24,7 +24,7 @@
     },
     {
       "icone": "escudo",
-      "t": "Por que fila e portão vêm antes da automação"
+      "t": "Por que fila e portêo vêm antes da automaçêo"
     },
     {
       "icone": "alvo",
@@ -48,7 +48,7 @@
             },
             {
               "icone": "chat",
-              "t": "Transcrição local",
+              "t": "Transcriçêo local",
               "sub": "Whisper large-v3"
             }
           ],
@@ -68,7 +68,7 @@
               "t": "Trecho literal"
             }
           ],
-          "detalhe": "O agente lê as transcrições e anota cada número ou fato com quem disse, o id do vídeo, a data e o trecho literal da transcrição. É a única matéria-prima que o roteiro pode usar.",
+          "detalhe": "O agente lê as transcrições e anota cada número ou fato com quem disse, o id do vídeo, a data e o trecho literal da transcriçêo. É a única matéria-prima que o roteiro pode usar.",
           "forte": true
         },
         {
@@ -85,7 +85,7 @@
               "t": "legenda.txt para aprovar"
             }
           ],
-          "detalhe": "O <code>claude -p</code>, pela assinatura e sem API, escreve as falas e os visuais em <code>roteiro.json</code> e o texto de aprovação em <code>legenda.txt</code>, sempre a partir da base."
+          "detalhe": "O <code>claude -p</code>, pela assinatura e sem API, escreve as falas e os visuais em <code>roteiro.json</code> e o texto de aprovaçêo em <code>legenda.txt</code>, sempre a partir da base."
         },
         {
           "icone": "portao",
@@ -94,14 +94,14 @@
           "itens": [
             {
               "icone": "check",
-              "t": "Trecho está na transcrição?"
+              "t": "Trecho está na transcriçêo?"
             },
             {
               "icone": "x",
-              "t": "Reprovou duas vezes: não sai"
+              "t": "Reprovou duas vezes: nêo sai"
             }
           ],
-          "detalhe": "O <code>checar.py</code> confere se cada trecho da base está mesmo na transcrição, se os números da fala estão por extenso, se o aviso do nicho e o CTA aparecem. Reprovou, o roteiro volta uma vez. Reprovou de novo, o vídeo não é feito."
+          "detalhe": "O <code>checar.py</code> confere se cada trecho da base está mesmo na transcriçêo, se os números da fala estêo por extenso, se o aviso do nicho e o CTA aparecem. Reprovou, o roteiro volta uma vez. Reprovou de novo, o vídeo nêo é feito."
         },
         {
           "icone": "usuario",
@@ -117,11 +117,11 @@
               "t": "Fonte em toda cena"
             }
           ],
-          "detalhe": "O avatar do Nei sai do estúdio do HeyGen (assinatura). Se falhar, sai a versão com foto e voz local. O palco é uma página renderizada quadro a quadro, com contadores, legenda palavra a palavra e a fonte na tela em toda cena."
+          "detalhe": "O avatar do Nei sai do estúdio do HeyGen (assinatura). Se falhar, sai a versêo com foto e voz local. O palco é uma página renderizada quadro a quadro, com contadores, legenda palavra a palavra e a fonte na tela em toda cena."
         },
         {
           "icone": "enviar",
-          "titulo": "Publicação",
+          "titulo": "Publicaçêo",
           "sub": "canal + bot",
           "itens": [
             {
@@ -133,28 +133,28 @@
               "t": "Vídeo, sem pauta ou falhou"
             }
           ],
-          "detalhe": "O vídeo vai ao canal do YouTube pelo <code>yt-pubx</code> e sempre ao bot no Telegram. O bot recebe uma de três coisas: o vídeo, \"sem pauta\" (dia fraco não vira vídeo) ou \"falhou em X\"."
+          "detalhe": "O vídeo vai ao canal do YouTube pelo <code>yt-pubx</code> e sempre ao bot no Telegram. O bot recebe uma de três coisas: o vídeo, \"sem pauta\" (dia fraco nêo vira vídeo) ou \"falhou em X\"."
         }
       ],
       "volta": "Reprovou na conferência: o roteiro volta uma vez",
-      "legenda": "Sem fila e sem portão, automatizar rede social vira postar errado mais rápido. Por isso este é o degrau 4: ele usa o terminal, o assistente e a fila dos degraus anteriores.",
+      "legenda": "Sem fila e sem portêo, automatizar rede social vira postar errado mais rápido. Por isso este é o degrau 4: ele usa o terminal, o assistente e a fila dos degraus anteriores.",
       "rolagem": true,
       "rolagem_fim": {
         "titulo": "A esteira inteira",
-        "texto": "Coleta e transcrição alimentam a base; a base limita o roteiro; a conferência barra o que não tem fonte; o avatar e o palco montam o vídeo; a publicação sempre avisa você. Cada estação é uma aula deste curso."
+        "texto": "Coleta e transcriçêo alimentam a base; a base limita o roteiro; a conferência barra o que nêo tem fonte; o avatar e o palco montam o vídeo; a publicaçêo sempre avisa você. Cada estaçêo é uma aula deste curso."
       }
     },
     {
       "tipo": "passos",
       "titulo": "Qual ferramenta faz o quê",
-      "sub": "Clique em cada uma. Todas são repositórios abertos do ARCKHÉ.",
+      "sub": "Clique em cada uma. Todas sêo repositórios abertos do ARCKHÉ.",
       "passos": [
         {
           "titulo": "r7e e r7ex",
           "sub": "uma tese vira reel",
           "texto": [
             "Você entrega uma ideia forte e sai um reel 9:16 de 30 a 40 segundos, no roteiro de 7 etapas de gatilho, do gancho com número ao pedido de comentário.",
-            "O <b>r7e</b> (reel7etapas) deu o roteiro; o <b>r7ex</b> é o padrão novo (18/10/2026), com acabamento de telejornal. Aulas 2 deste curso."
+            "O <b>r7e</b> (reel7etapas) deu o roteiro; o <b>r7ex</b> é o padrêo novo (18/10/2026), com acabamento de telejornal. Aulas 2 deste curso."
           ],
           "exemplo": {
             "rot": "Entrada → saída",
@@ -177,8 +177,8 @@
           "titulo": "promoavatar3",
           "sub": "três vídeos por público",
           "texto": [
-            "O mesmo assunto rende três roteiros para o mesmo público: <b>alcance</b> (ser compartilhado), <b>autoridade</b> (ser salvo) e <b>promocional</b> (ligar dor a solução).",
-            "Ordem recomendada de publicação: alcance → autoridade → promocional. Aula 6."
+            "O mesmo assunto rende três roteiros para o mesmo público: <b>alcance</b> (ser compartilhado), <b>autoridade</b> (ser salvo) e <b>promocional</b> (ligar dor a soluçêo).",
+            "Ordem recomendada de publicaçêo: alcance → autoridade → promocional. Aula 6."
           ],
           "exemplo": {
             "rot": "Entrada → saída",
@@ -189,7 +189,7 @@
           "titulo": "Os radares (xviral)",
           "sub": "finviral, saudeviral, advviral",
           "texto": [
-            "Assistem ao que os maiores do nicho publicaram, conferem cada número na transcrição e publicam um curto por dia, com a fonte na tela e o aviso do nicho.",
+            "Assistem ao que os maiores do nicho publicaram, conferem cada número na transcriçêo e publicam um curto por dia, com a fonte na tela e o aviso do nicho.",
             "Finanças, saúde e direito usam o <b>mesmo motor</b>; só mudam a lista de canais, as regras e o horário. Aulas 3, 4, 5 e 7."
           ],
           "exemplo": {
@@ -202,7 +202,7 @@
     {
       "tipo": "codigo",
       "titulo": "A ficha do seu canal",
-      "sub": "Copie e preencha antes de qualquer automação. Ela guia o resto do curso.",
+      "sub": "Copie e preencha antes de qualquer automaçêo. Ela guia o resto do curso.",
       "blocos": [
         {
           "rot": "meu-canal.md",
@@ -215,11 +215,11 @@
         "abas": [
           {
             "rot": "O que muda entre os radares",
-            "html": "<ul><li><b>finviral</b>: finanças, Top 10 do ranking Anbima FInfluence, roda às 02:00, aviso \"não é recomendação de investimento\".</li><li><b>saudeviral</b>: saúde, médicos, nutricionistas e psicólogos de maior audiência, roda às 05:00, aviso \"não substitui consulta médica\" e carimbo SEM CONSENSO.</li><li><b>advviral</b>: direito, 10 advogados do YouTube, roda às 08:00, aviso \"não substitui orientação de um advogado\".</li></ul>"
+            "html": "<ul><li><b>finviral</b>: finanças, Top 10 do ranking Anbima FInfluence, roda às 02:00, aviso \"nêo é recomendaçêo de investimento\".</li><li><b>saudeviral</b>: saúde, médicos, nutricionistas e psicólogos de maior audiência, roda às 05:00, aviso \"nêo substitui consulta médica\" e carimbo SEM CONSENSO.</li><li><b>advviral</b>: direito, 10 advogados do YouTube, roda às 08:00, aviso \"nêo substitui orientaçêo de um advogado\".</li></ul>"
           },
           {
             "rot": "O que é igual",
-            "html": "<p>Coleta por transcrição, <code>base.md</code> com trecho literal, roteiro pelo <code>claude -p</code> na assinatura, conferência pelo <code>checar.py</code>, avatar pelo estúdio, quadro 0 com data e o número mais forte, gancho de comentário e CTA para o ARCKHÉ AI.</p><p>Os horários são diferentes para não disputarem a GPU e o HeyGen.</p>"
+            "html": "<p>Coleta por transcriçêo, <code>base.md</code> com trecho literal, roteiro pelo <code>claude -p</code> na assinatura, conferência pelo <code>checar.py</code>, avatar pelo estúdio, quadro 0 com data e o número mais forte, gancho de comentário e CTA para o ARCKHÉ AI.</p><p>Os horários sêo diferentes para nêo disputarem a GPU e o HeyGen.</p>"
           }
         ]
       }
@@ -233,7 +233,7 @@
     {
       "tipo": "quiz",
       "titulo": "Teste o que aprendeu",
-      "sub": "A explicação aparece depois da sua resposta.",
+      "sub": "A explicaçêo aparece depois da sua resposta.",
       "perguntas": [
         {
           "p": "O roteiro de um radar foi reprovado pela conferência duas vezes seguidas. O que acontece?",
@@ -241,10 +241,10 @@
             "O agente troca os números por arredondados.",
             "O vídeo sai assim mesmo, com um aviso.",
             "O roteiro volta indefinidamente até passar.",
-            "O vídeo não é feito, e o bot recebe a falha."
+            "O vídeo nêo é feito, e o bot recebe a falha."
           ],
           "certa": 3,
-          "explica": "Reprovou uma vez, o roteiro volta para correção. Reprovou de novo, o vídeo não é feito. Melhor um dia sem vídeo do que um número sem fonte.",
+          "explica": "Reprovou uma vez, o roteiro volta para correçêo. Reprovou de novo, o vídeo nêo é feito. Melhor um dia sem vídeo do que um número sem fonte.",
           "cert": true,
           "ref": "diagrama"
         },
@@ -261,15 +261,15 @@
           "ref": "passos"
         },
         {
-          "p": "O que o bot no Telegram recebe numa manhã em que os canais do nicho não publicaram nada relevante?",
+          "p": "O que o bot no Telegram recebe numa manhê em que os canais do nicho nêo publicaram nada relevante?",
           "opcoes": [
             "Um vídeo curto com o que houver, mesmo fraco.",
-            "Nada: o silêncio quer dizer que não houve vídeo.",
+            "Nada: o silêncio quer dizer que nêo houve vídeo.",
             "A mensagem \"sem pauta\".",
             "Um vídeo antigo republicado."
           ],
           "certa": 2,
-          "explica": "O bot sempre recebe uma de três coisas: o vídeo, \"sem pauta\" ou \"falhou em X\". Dia fraco não vira vídeo, e silêncio nunca é resposta.",
+          "explica": "O bot sempre recebe uma de três coisas: o vídeo, \"sem pauta\" ou \"falhou em X\". Dia fraco nêo vira vídeo, e silêncio nunca é resposta.",
           "ref": "diagrama"
         },
         {
@@ -277,7 +277,7 @@
           "opcoes": [
             "Porque o YouTube só aceita um envio por hora.",
             "Por sorteio.",
-            "Para não disputarem a GPU e o HeyGen na mesma máquina.",
+            "Para nêo disputarem a GPU e o HeyGen na mesma máquina.",
             "Porque cada público acorda num horário."
           ],
           "certa": 2,
@@ -306,7 +306,7 @@
           "icone": "lista"
         },
         {
-          "t": "Visão geral da formação (aula do degrau 4)",
+          "t": "Visêo geral da formaçêo (aula do degrau 4)",
           "href": "https://linnoff88-dev.github.io/
           "icone": "camadas"
         }

@@ -1,13 +1,13 @@
 {
   "slug": "agenda-e-portao",
   "num": 7,
-  "titulo": "Agenda com portão: o canal roda sozinho, você decide",
-  "titulo_curto": "Agenda e portão",
+  "titulo": "Agenda com portêo: o canal roda sozinho, você decide",
+  "titulo_curto": "Agenda e portêo",
   "menu": "Agenda",
   "minutos": 18,
   "hero_alt": "Calendário de parede com marcações de madrugada e um celular mostrando uma mensagem de aviso.",
-  "lead": "A agenda transforma a esteira num canal: uma rodada por dia, em horário fixo, sem você lembrar. Mas agenda sem portão é postar errado mais rápido. Nesta aula você escreve o timer, decide o que acontece num dia sem assunto e roda uma semana aprovando cada vídeo, até as recusas pararem.",
-  "objetivo": "escrever o agendamento do seu canal e rodar uma semana com aprovação manual, transformando cada recusa numa regra.",
+  "lead": "A agenda transforma a esteira num canal: uma rodada por dia, em horário fixo, sem você lembrar. Mas agenda sem portêo é postar errado mais rápido. Nesta aula você escreve o timer, decide o que acontece num dia sem assunto e roda uma semana aprovando cada vídeo, até as recusas pararem.",
+  "objetivo": "escrever o agendamento do seu canal e rodar uma semana com aprovaçêo manual, transformando cada recusa numa regra.",
   "competencias": [
     "agenda-com-portao",
     "dia-sem-pauta",
@@ -28,7 +28,7 @@
     },
     {
       "icone": "portao",
-      "t": "A semana com portão e quando tirá-lo"
+      "t": "A semana com portêo e quando tirá-lo"
     }
   ],
   "secoes": [
@@ -71,12 +71,12 @@
               "t": "checar.py"
             }
           ],
-          "detalhe": "Coleta, base, roteiro, conferência, avatar e vídeo: as aulas 3 a 5 rodando sozinhas. Se o roteiro não tiver material, sai <code>SEM_PAUTA.txt</code> e a rodada termina ali.",
+          "detalhe": "Coleta, base, roteiro, conferência, avatar e vídeo: as aulas 3 a 5 rodando sozinhas. Se o roteiro nêo tiver material, sai <code>SEM_PAUTA.txt</code> e a rodada termina ali.",
           "forte": true
         },
         {
           "icone": "portao",
-          "titulo": "Seu portão",
+          "titulo": "Seu portêo",
           "sub": "na 1ª semana",
           "itens": [
             {
@@ -88,7 +88,7 @@
               "t": "Recuso + regra"
             }
           ],
-          "detalhe": "Na primeira semana nada vai ao ar sem a sua aprovação. Cada recusa é anotada com o motivo e vira regra em <code>regras.md</code>. Só depois de 3 dias seguidos sem recusar pense em tirar o portão de alguma etapa."
+          "detalhe": "Na primeira semana nada vai ao ar sem a sua aprovaçêo. Cada recusa é anotada com o motivo e vira regra em <code>regras.md</code>. Só depois de 3 dias seguidos sem recusar pense em tirar o portêo de alguma etapa."
         },
         {
           "icone": "enviar",
@@ -112,7 +112,7 @@
         }
       ],
       "volta": "Cada recusa vira regra; a próxima rodada já lê",
-      "legenda": "O horário de cada radar é diferente (02:00, 05:00, 08:00) para não disputarem a GPU e o estúdio do avatar."
+      "legenda": "O horário de cada radar é diferente (02:00, 05:00, 08:00) para nêo disputarem a GPU e o estúdio do avatar."
     },
     {
       "tipo": "passos",
@@ -154,7 +154,7 @@
         },
         {
           "titulo": "Dia fraco",
-          "sub": "não vira vídeo",
+          "sub": "nêo vira vídeo",
           "texto": [
             "Escreva antes o que acontece num dia sem assunto: nenhum vídeo, e a mensagem \"sem pauta\" com o motivo. Forçar vídeo em dia fraco é o primeiro passo para publicar errado."
           ],
@@ -196,11 +196,11 @@
         "abas": [
           {
             "rot": "Por que Persistent=false",
-            "html": "<p>Com <code>Persistent=false</code>, uma rodada perdida (máquina desligada às 02:00) <b>não</b> roda atrasada quando a máquina volta. Para um radar do dia, um vídeo de ontem publicado à tarde não serve.</p>"
+            "html": "<p>Com <code>Persistent=false</code>, uma rodada perdida (máquina desligada às 02:00) <b>nêo</b> roda atrasada quando a máquina volta. Para um radar do dia, um vídeo de ontem publicado à tarde nêo serve.</p>"
           },
           {
             "rot": "Os tetos",
-            "html": "<p><code>TimeoutStartSec</code> e <code>MemoryMax</code> são tetos: a rodada que travar é encerrada e a que inchar não derruba a máquina. Uma rodada sem teto que trava às 02:00 ainda está travada às 09:00.</p>"
+            "html": "<p><code>TimeoutStartSec</code> e <code>MemoryMax</code> sêo tetos: a rodada que travar é encerrada e a que inchar nêo derruba a máquina. Uma rodada sem teto que trava às 02:00 ainda está travada às 09:00.</p>"
           }
         ]
       }
@@ -228,17 +228,17 @@
       },
       "msg": {
         "inicio": "5 rodadas na agenda. Clique em \"Rodar a semana\".",
-        "rodando": "Cada rodada: coleta, base, roteiro, conferência e o seu portão.",
-        "parou": "Interrompido: a rodada do meio não terminou. Na próxima, ela recomeça; as que já saíram não são refeitas.",
-        "retoma": "Retomada: o que já foi aprovado não é refeito.",
+        "rodando": "Cada rodada: coleta, base, roteiro, conferência e o seu portêo.",
+        "parou": "Interrompido: a rodada do meio nêo terminou. Na próxima, ela recomeça; as que já saíram nêo sêo refeitas.",
+        "retoma": "Retomada: o que já foi aprovado nêo é refeito.",
         "fim": "Semana completa: cinco vídeos aprovados.",
-        "fimfalha": "Quarta não teve assunto: nenhum vídeo, e o bot recebeu \"sem pauta\". Dia fraco não vira vídeo."
+        "fimfalha": "Quarta nêo teve assunto: nenhum vídeo, e o bot recebeu \"sem pauta\". Dia fraco nêo vira vídeo."
       },
-      "legenda": "Simulação ilustrativa no navegador. A quarta sem pauta é proposital, para mostrar que um dia vazio é resultado normal, não erro."
+      "legenda": "Simulaçêo ilustrativa no navegador. A quarta sem pauta é proposital, para mostrar que um dia vazio é resultado normal, nêo erro."
     },
     {
       "tipo": "pratica",
-      "titulo": "Prática: agenda e semana com portão",
+      "titulo": "Prática: agenda e semana com portêo",
       "sub": "Exercícios 5 e 6 da sequência 4.",
       "exercicios": [
         {
@@ -250,11 +250,11 @@
         },
         {
           "id": "e6",
-          "titulo": "E6 · O portão antes de publicar",
+          "titulo": "E6 · O portêo antes de publicar",
           "min": "1 semana",
           "dias": 7,
-          "texto": "Rode uma semana com aprovação manual antes de cada publicação. Anote o que recusou e por quê; cada recusa vira uma regra em <code>regras.md</code>.",
-          "pronto": "você passou 3 dias seguidos sem precisar recusar. Só então pense em tirar o portão de alguma etapa."
+          "texto": "Rode uma semana com aprovaçêo manual antes de cada publicaçêo. Anote o que recusou e por quê; cada recusa vira uma regra em <code>regras.md</code>.",
+          "pronto": "você passou 3 dias seguidos sem precisar recusar. Só entêo pense em tirar o portêo de alguma etapa."
         }
       ],
       "fonte": "Exercícios completos: <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/04-redes.md</a>."
@@ -262,26 +262,26 @@
     {
       "tipo": "quiz",
       "titulo": "Teste o que aprendeu",
-      "sub": "A explicação aparece depois da sua resposta.",
+      "sub": "A explicaçêo aparece depois da sua resposta.",
       "perguntas": [
         {
-          "p": "Quando é razoável tirar o portão de uma etapa?",
+          "p": "Quando é razoável tirar o portêo de uma etapa?",
           "opcoes": [
-            "Nunca: o portão é obrigatório em tudo.",
+            "Nunca: o portêo é obrigatório em tudo.",
             "Depois de 3 dias seguidos sem precisar recusar nada.",
             "Quando o canal passar de mil inscritos.",
             "Na primeira semana, para ganhar tempo."
           ],
           "certa": 1,
-          "explica": "O E6 pede três dias seguidos sem recusa. Antes disso, o portão ainda está ensinando regras novas ao canal.",
+          "explica": "O E6 pede três dias seguidos sem recusa. Antes disso, o portêo ainda está ensinando regras novas ao canal.",
           "cert": true,
           "ref": "pratica"
         },
         {
-          "p": "Às 9 h você não recebeu nada do bot. O que isso quer dizer?",
+          "p": "Às 9 h você nêo recebeu nada do bot. O que isso quer dizer?",
           "opcoes": [
             "Que foi um dia sem pauta.",
-            "Que o vídeo saiu e não precisava avisar.",
+            "Que o vídeo saiu e nêo precisava avisar.",
             "Nada: é normal.",
             "Que algo travou antes do aviso: toda rodada termina com vídeo, \"sem pauta\" ou \"falhou em X\"."
           ],
@@ -290,7 +290,7 @@
           "ref": "diagrama"
         },
         {
-          "p": "Amanhã é feriado e você não quer vídeo. O que fazer sem desligar a agenda?",
+          "p": "Amanhê é feriado e você nêo quer vídeo. O que fazer sem desligar a agenda?",
           "opcoes": [
             "Desligar o computador.",
             "Deixar sair e apagar depois.",
@@ -307,7 +307,7 @@
             "Porque o systemd exige.",
             "Para economizar disco.",
             "Para rodar duas vezes por dia.",
-            "Para que uma rodada perdida não rode atrasada, publicando o radar de ontem à tarde."
+            "Para que uma rodada perdida nêo rode atrasada, publicando o radar de ontem à tarde."
           ],
           "certa": 3,
           "explica": "Um radar do dia perde o sentido fora de hora. Rodada perdida fica perdida; a próxima vem no horário.",
