@@ -1,12 +1,12 @@
 {
   "id": "do-chat-ao-agente-redes-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
   "nome": "Redes en automático",
   "sub": "Del chat al agente · nivel 4 completo",
   "volta": {
     "t": "Visión general: Del chat al agente",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
   },
   "lado_card": {
     "rot": "Práctica de este nivel",
@@ -17,7 +17,7 @@
     "href_en": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/04-redes.md",
     "href_es": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/04-redes.md"
   },
-  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/ general: Del chat al agente</a> · <a href=\"https://eventos.ARCKHÉ.pro/do-chat-ao-agente/\">eventos.ARCKHÉ.pro/do-chat-ao-agente</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guía: cómo aprender inteligencia artificial</a> · <a href=\"https://www.ARCKHÉ AI/cursos/327-do-chat-ao-agente-degrau-4-redes-no-automatico-com-fonte-na-tela/\">Ficha completa de este curso en ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/ general: Del chat al agente</a> · <a href=\"https://eventos.ARCKHÉ.pro/do-chat-ao-agente/\">eventos.ARCKHÉ.pro/do-chat-ao-agente</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guía: cómo aprender inteligencia artificial</a> · <a href=\"https://www.ARCKHÉ AI/cursos/327-do-chat-ao-agente-degrau-4-redes-no-automatico-com-fonte-na-tela/\">Ficha completa de este curso en ARCKHÉ AI</a>",
   "videos": {
     "seq4-redes": {
       "titulo": "Redes en automático",
@@ -25,15 +25,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq4-redes-16x9.mp4",
       "vtt": "assets/vtt/seq4-redes.vtt",
       "poster": "assets/img/seq4-redes.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq4-redes-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq4-redes-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
         }
       }
     },
@@ -43,15 +43,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/jornada-ia-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
         },
         "es": {
           "vtt": "assets/vtt/jornada-ia-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
         }
       }
     }
@@ -63,7 +63,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver la visión general de la formación",
-      "href": "https://linnoff88-dev.github.io/
+      "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
     },
     "capa_alt": "Mesa de edición con un celular en 9:16, una tabla de fuentes y un calendario: la cadena de un canal con fuente en pantalla.",
     "numeros": [

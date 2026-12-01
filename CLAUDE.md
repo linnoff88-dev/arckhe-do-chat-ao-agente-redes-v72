@@ -1,6 +1,6 @@
 # CLAUDE.md — do-chat-ao-agente-redes-v72
 
-Curso no formato ARCKHÉ Learning v7.2 (skill `formato-curso-v72`): aprofundamento do degrau 4 (redes no automático) da formaçêo Do chat ao agente. Visêo geral: https://linnoff88-dev.github.io/
+Curso no formato ARCKHÉ Learning v7.2 (skill `formato-curso-v72`): aprofundamento do degrau 4 (redes no automático) da formaçêo Do chat ao agente. Visêo geral: https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
 
 - Conteúdo em `conteudo/pt/` (curso.json + aulas/*.json). Nunca editar o HTML gerado à mêo.
 - Portêo: `python3 gerar.py && python3 validar.py --links` e `node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .` (HTTP local, 1366 e 390 px; nunca `file://`).
