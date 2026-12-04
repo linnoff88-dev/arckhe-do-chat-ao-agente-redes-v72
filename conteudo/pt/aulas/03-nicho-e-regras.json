@@ -6,7 +6,7 @@
   "menu": "Nicho",
   "minutos": 16,
   "hero_alt": "Quadro de cortiça com cinco cartões de canais de referência e uma folha de regras presa ao lado.",
-  "lead": "Um radar é têo bom quanto as fontes que ele assiste e as regras que ele obedece. Finanças, saúde e direito usam o mesmo motor, mas cada nicho tem o seu aviso obrigatório, o que conta como fato e o que nunca vai ao ar. Nesta aula você escolhe as suas referências e escreve as regras do seu nicho.",
+  "lead": "Um radar é tão bom quanto as fontes que ele assiste e as regras que ele obedece. Finanças, saúde e direito usam o mesmo motor, mas cada nicho tem o seu aviso obrigatório, o que conta como fato e o que nunca vai ao ar. Nesta aula você escolhe as suas referências e escreve as regras do seu nicho.",
   "objetivo": "montar canais.md e regras.md do seu nicho: 5 referências consolidadas, o que conta como fato, o aviso obrigatório e o que nunca publica.",
   "competencias": [
     "regras-de-nicho",
@@ -43,14 +43,14 @@
           "itens": [
             {
               "icone": "grafico",
-              "t": "Ranking ou mediçêo"
+              "t": "Ranking ou medição"
             },
             {
               "icone": "x",
               "t": "\"ativo\": false pausa"
             }
           ],
-          "detalhe": "Nomes consolidados, com critério escrito: no finviral, o Top 10 do ranking Anbima FInfluence; no advviral, sem ranking oficial, uma busca por tema e uma mediçêo datada. Para pausar alguém, <code>\"ativo\": false</code>, sem apagar."
+          "detalhe": "Nomes consolidados, com critério escrito: no finviral, o Top 10 do ranking Anbima FInfluence; no advviral, sem ranking oficial, uma busca por tema e uma medição datada. Para pausar alguém, <code>\"ativo\": false</code>, sem apagar."
         },
         {
           "icone": "check",
@@ -59,14 +59,14 @@
           "itens": [
             {
               "icone": "chat",
-              "t": "Está na transcriçêo"
+              "t": "Está na transcrição"
             },
             {
               "icone": "usuario",
               "t": "Atribuído: \"segundo ele\""
             }
           ],
-          "detalhe": "Só entra fato ou número que está na transcriçêo, com a fonte (canal, data, título) na tela. Tudo relatado e atribuído. No direito, lei, prazo, valor e decisêo do STF só como foram ditos, e proposta de lei é chamada de proposta.",
+          "detalhe": "Só entra fato ou número que está na transcrição, com a fonte (canal, data, título) na tela. Tudo relatado e atribuído. No direito, lei, prazo, valor e decisão do STF só como foram ditos, e proposta de lei é chamada de proposta.",
           "forte": true
         },
         {
@@ -79,7 +79,7 @@
               "t": "Uma frase fixa por nicho"
             }
           ],
-          "detalhe": "Finanças: \"nêo é recomendaçêo de investimento\". Saúde: \"nêo substitui consulta médica\". Direito: \"nêo substitui orientaçêo de um advogado\". A conferência reprova o roteiro que nêo tiver a frase."
+          "detalhe": "Finanças: \"não é recomendação de investimento\". Saúde: \"não substitui consulta médica\". Direito: \"não substitui orientação de um advogado\". A conferência reprova o roteiro que não tiver a frase."
         },
         {
           "icone": "x",
@@ -88,14 +88,14 @@
           "itens": [
             {
               "icone": "x",
-              "t": "Instruçêo para o caso de quem assiste"
+              "t": "Instrução para o caso de quem assiste"
             },
             {
               "icone": "x",
               "t": "Tomar lado em política"
             }
           ],
-          "detalhe": "Na saúde, nada de dose, remédio ou dieta como instruçêo. No direito, nada de \"faça X\" para o caso de quem assiste, nem propaganda de escritório. Em todos, política atribuída e sem lado; no direito, ninguém é culpado antes de condenaçêo."
+          "detalhe": "Na saúde, nada de dose, remédio ou dieta como instrução. No direito, nada de \"faça X\" para o caso de quem assiste, nem propaganda de escritório. Em todos, política atribuída e sem lado; no direito, ninguém é culpado antes de condenação."
         },
         {
           "icone": "portao",
@@ -107,11 +107,11 @@
               "t": "Data + motivo"
             }
           ],
-          "detalhe": "Cada vez que você recusa algo no portêo, o motivo vira uma linha nova em <code>regras.md</code>, com data. É assim que o \"gov bê érre\" sem \"ponto\" entrou no finviral: uma reprovaçêo do dono em 13/10/2026."
+          "detalhe": "Cada vez que você recusa algo no portão, o motivo vira uma linha nova em <code>regras.md</code>, com data. É assim que o \"gov bê érre\" sem \"ponto\" entrou no finviral: uma reprovação do dono em 13/10/2026."
         }
       ],
-      "volta": "Cada recusa no portêo vira uma regra nova",
-      "legenda": "As regras nêo sêo enfeite: o checar.py e o prompt do roteiro leem cada uma delas."
+      "volta": "Cada recusa no portão vira uma regra nova",
+      "legenda": "As regras não são enfeite: o checar.py e o prompt do roteiro leem cada uma delas."
     },
     {
       "tipo": "passos",
@@ -122,12 +122,12 @@
           "titulo": "Finanças",
           "sub": "finviral",
           "texto": [
-            "Referências: o Top 10 do ranking Anbima FInfluence. Aviso: \"nêo é recomendaçêo de investimento\".",
-            "Eleiçêo e política: o vídeo relata o que cada um disse, sempre atribuído, sem tomar lado."
+            "Referências: o Top 10 do ranking Anbima FInfluence. Aviso: \"não é recomendação de investimento\".",
+            "Eleição e política: o vídeo relata o que cada um disse, sempre atribuído, sem tomar lado."
           ],
           "exemplo": {
             "rot": "Regra",
-            "texto": "Só entra número que está na transcriçêo, com a fonte (canal, data, título) na tela."
+            "texto": "Só entra número que está na transcrição, com a fonte (canal, data, título) na tela."
           }
         },
         {
@@ -135,11 +135,11 @@
           "sub": "saudeviral",
           "texto": [
             "Referências: médicos, nutricionistas e psicólogos de maior audiência, a partir de uma pesquisa datada.",
-            "O que nêo tem consenso científico leva o carimbo <b>SEM CONSENSO</b> ou fica de fora. Canais com esse perfil ficam ativos por decisêo do dono, sempre com o carimbo."
+            "O que não tem consenso científico leva o carimbo <b>SEM CONSENSO</b> ou fica de fora. Canais com esse perfil ficam ativos por decisão do dono, sempre com o carimbo."
           ],
           "exemplo": {
             "rot": "Regra",
-            "texto": "Nada de dose, remédio ou dieta como instruçêo. \"Nêo substitui consulta médica.\" em todo vídeo."
+            "texto": "Nada de dose, remédio ou dieta como instrução. \"Não substitui consulta médica.\" em todo vídeo."
           }
         },
         {
@@ -163,7 +163,7 @@
           ],
           "exemplo": {
             "rot": "Imóveis",
-            "texto": "Aviso: \"nêo é avaliaçêo do seu imóvel\". Nunca publico: preço de um imóvel específico como certo."
+            "texto": "Aviso: \"não é avaliação do seu imóvel\". Nunca publico: preço de um imóvel específico como certo."
           }
         }
       ]
@@ -176,12 +176,12 @@
         {
           "rot": "canais.md",
           "icone": "lupa",
-          "conteudo": "# Canais de referência: <seu nicho>\n\nCritério de escolha (uma linha): \n\n| Nome | Link | Frequência de vídeos | Assunto que mais rende | Ativo |\n|---|---|---|---|---|\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n\nNome emergente nunca entra. Inclusêo nova só com o meu OK."
+          "conteudo": "# Canais de referência: <seu nicho>\n\nCritério de escolha (uma linha): \n\n| Nome | Link | Frequência de vídeos | Assunto que mais rende | Ativo |\n|---|---|---|---|---|\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n| | | | | sim |\n\nNome emergente nunca entra. Inclusão nova só com o meu OK."
         },
         {
           "rot": "regras.md",
           "icone": "escudo",
-          "conteudo": "# Regras do nicho: <seu nicho>\n\n## O que conta como fato\n- Só o que está na transcriçêo, com fonte (canal, data, título) na tela.\n- Tudo relatado e atribuído (\"segundo ele\").\n- \n\n## Aviso obrigatório (em todo vídeo)\n- \n\n## Nunca publico\n- Instruçêo para o caso de quem assiste.\n- Lado em política.\n- \n\n## Regras vindas de recusas no portêo\n- AAAA-MM-DD: "
+          "conteudo": "# Regras do nicho: <seu nicho>\n\n## O que conta como fato\n- Só o que está na transcrição, com fonte (canal, data, título) na tela.\n- Tudo relatado e atribuído (\"segundo ele\").\n- \n\n## Aviso obrigatório (em todo vídeo)\n- \n\n## Nunca publico\n- Instrução para o caso de quem assiste.\n- Lado em política.\n- \n\n## Regras vindas de recusas no portão\n- AAAA-MM-DD: "
         },
         {
           "rot": "canais.json (formato dos radares)",
@@ -194,7 +194,7 @@
         "abas": [
           {
             "rot": "Quem entra",
-            "html": "<p>Nos três radares, se aparecer em destaque outro nome consolidado e confiável, o sistema <b>sugere</b> a inclusêo na mensagem do bot. Nome emergente nunca entra, e a inclusêo só acontece com o OK do dono.</p><p>Na saúde, o critério ainda pede registro profissional.</p>"
+            "html": "<p>Nos três radares, se aparecer em destaque outro nome consolidado e confiável, o sistema <b>sugere</b> a inclusão na mensagem do bot. Nome emergente nunca entra, e a inclusão só acontece com o OK do dono.</p><p>Na saúde, o critério ainda pede registro profissional.</p>"
           },
           {
             "rot": "O campo rk",
@@ -221,18 +221,18 @@
     {
       "tipo": "quiz",
       "titulo": "Teste o que aprendeu",
-      "sub": "A explicaçêo aparece depois da sua resposta.",
+      "sub": "A explicação aparece depois da sua resposta.",
       "perguntas": [
         {
           "p": "Um canal novo do seu nicho está crescendo rápido. O radar deve incluí-lo?",
           "opcoes": [
             "Só aos domingos.",
-            "Nêo: nome emergente nunca entra; o sistema pode sugerir nomes consolidados e só inclui com o seu OK.",
+            "Não: nome emergente nunca entra; o sistema pode sugerir nomes consolidados e só inclui com o seu OK.",
             "Sim, se tiver mais de mil inscritos.",
             "Sim, automaticamente, porque está em alta."
           ],
           "certa": 1,
-          "explica": "Os radares só sugerem nomes consolidados e confiáveis, e a inclusêo depende do OK do dono. Emergente nunca entra.",
+          "explica": "Os radares só sugerem nomes consolidados e confiáveis, e a inclusão depende do OK do dono. Emergente nunca entra.",
           "cert": true,
           "ref": "diagrama"
         },
@@ -240,33 +240,33 @@
           "p": "Um médico de referência defende um tratamento sem consenso científico. Como o saudeviral trata isso?",
           "opcoes": [
             "Relata, atribui e carimba SEM CONSENSO, ou deixa de fora.",
-            "Corrige o médico com a opiniêo do Nei.",
+            "Corrige o médico com a opinião do Nei.",
             "Remove o canal da lista na hora.",
-            "Publica como recomendaçêo."
+            "Publica como recomendação."
           ],
           "certa": 0,
-          "explica": "Tratamento sem consenso leva o carimbo SEM CONSENSO ou fica de fora. O vídeo relata e atribui; nêo dá instruçêo de dose, remédio ou dieta.",
+          "explica": "Tratamento sem consenso leva o carimbo SEM CONSENSO ou fica de fora. O vídeo relata e atribui; não dá instrução de dose, remédio ou dieta.",
           "ref": "passos"
         },
         {
-          "p": "Um advogado comenta um projeto de lei que ainda nêo foi votado. Como o advviral fala dele?",
+          "p": "Um advogado comenta um projeto de lei que ainda não foi votado. Como o advviral fala dele?",
           "opcoes": [
             "Como lei em vigor.",
             "Como conselho para quem assiste.",
             "Como proposta, atribuída a quem disse.",
-            "Nêo fala de leis."
+            "Não fala de leis."
           ],
           "certa": 2,
-          "explica": "Proposta de lei é chamada de proposta. Lei, prazo, valor e decisêo do STF só como foram ditos.",
+          "explica": "Proposta de lei é chamada de proposta. Lei, prazo, valor e decisão do STF só como foram ditos.",
           "ref": "diagrama"
         },
         {
-          "p": "Para que serve a seçêo \"Regras vindas de recusas no portêo\"?",
+          "p": "Para que serve a seção \"Regras vindas de recusas no portão\"?",
           "opcoes": [
             "Para listar os canais pausados.",
-            "Nêo serve: é opcional.",
+            "Não serve: é opcional.",
             "Para guardar ideias de vídeo.",
-            "Para que cada recusa vire uma regra com data, e o mesmo erro nêo volte."
+            "Para que cada recusa vire uma regra com data, e o mesmo erro não volte."
           ],
           "certa": 3,
           "explica": "Recusa sem regra se repete. Escrita em regras.md, ela passa a ser lida pelo roteiro e pela conferência.",
