@@ -39,7 +39,7 @@ python3 gerar.py && python3 validar.py --links
 
 HTML estático, sem build e sem backend. O progresso fica só no navegador de quem estuda. Vídeos da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes), release `video-v2.0.0`).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
 
 ## Mais no ARCKHÉ AI
 
