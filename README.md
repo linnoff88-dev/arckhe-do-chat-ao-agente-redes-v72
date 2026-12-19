@@ -1,12 +1,12 @@
-[![arckhe-do-chat-ao-agente-redes-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
+[![arckhe-do-chat-ao-agente-redes-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/)
 
 # Redes no automático, com fonte na tela — curso (ARCKHÉ AI Learning v7.2)
 
-Curso completo do **degrau 4** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/): desenhar o canal do seu nicho com regras, base com fonte, roteiro conferido, agenda e portão antes de publicar.
+Curso completo do **degrau 4** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/): desenhar o canal do seu nicho com regras, base com fonte, roteiro conferido, agenda e portão antes de publicar.
 
-**Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/
+**Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/
 
-**Other languages / Otros idiomas:** [English](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/en/) · [Español](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/es/)
+**Other languages / Otros idiomas:** [English](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/es/)
 
 ## As 8 aulas
 
@@ -21,7 +21,7 @@ Curso completo do **degrau 4** da formação [Do chat ao agente](https://linnoff
 
 Cada aula: objetivo em uma linha, diagrama clicável, texto curto, modelos com botão copiar, prática com "pronto quando" e teste comentado. A prática segue os exercícios de [jornada-agentes/exercicios/04-redes.md](https://github.com/linnoff88-dev/arckhe-jornada-agentes//blob/main/exercicios/04-redes.md).
 
-Fontes: [reel7etapas](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/), [r7ex](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/), [promoavatar](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/), [promoavatar3](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/), [finviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/), [saudeviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/) e [advviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/).
+Fontes: [reel7etapas](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/), [r7ex](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/), [promoavatar](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/), [promoavatar3](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/), [finviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/), [saudeviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/) e [advviral](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/).
 
 ## Como funciona
 
@@ -39,10 +39,10 @@ python3 gerar.py && python3 validar.py --links
 
 HTML estático, sem build e sem backend. O progresso fica só no navegador de quem estuda. Vídeos da série *Do chat ao agente* ([jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes), release `video-v2.0.0`).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/)
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-redes-v72/guia/)
